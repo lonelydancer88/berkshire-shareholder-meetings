@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>伯克希尔股东大会 · 巴菲特芒格问答全文检索</title>
+<style>
+  :root{
+    --bg:#f7f7f5; --panel:#ffffff; --ink:#1f2328; --muted:#6b7280;
+    --line:#e5e7eb; --accent:#b42318; --accent2:#1d4ed8; --mark:#fff2a8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.7;}
+  header{padding:16px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+  header h1{font-size:18px;margin:0}
+  header p{margin:4px 0 0;color:var(--muted);font-size:13px}
+  .layout{display:flex;height:calc(100vh - 64px)}
+  aside{width:300px;border-right:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column}
+  .search{padding:12px;border-bottom:1px solid var(--line)}
+  .search input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font-size:14px;outline:none}
+  .search input:focus{border-color:var(--accent2)}
+  .meta{padding:8px 12px;color:var(--muted);font-size:12px}
+  .years{overflow:auto;padding:6px 8px 20px}
+  .yr{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;border-radius:7px;cursor:pointer;font-size:14px}
+  .yr:hover{background:#f0f1f3}
+  .yr.active{background:#eef2ff;color:var(--accent2);font-weight:600}
+  .tag{font-size:11px;padding:1px 7px;border-radius:999px;background:#fde8e8;color:var(--accent)}
+  .tag.en{background:#e0ecff;color:var(--accent2)}
+  main{flex:1;overflow:auto;padding:24px 32px}
+  .doc{max-width:880px;margin:0 auto}
+  .doc h1{font-size:22px;border-bottom:2px solid var(--line);padding-bottom:8px}
+  .doc h2{font-size:18px;margin-top:28px;color:#374151}
+  .doc h3{font-size:15px;margin-top:18px;color:#4b5563}
+  .doc blockquote{margin:10px 0;padding:6px 14px;border-left:3px solid var(--line);color:var(--muted);background:#fafafa}
+  .doc p{margin:10px 0;white-space:pre-wrap}
+  mark{background:var(--mark);padding:0 1px;border-radius:2px}
+  .results{position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--line);
+          border-radius:8px;max-height:50vh;overflow:auto;display:none;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+  .results.show{display:block}
+  .res{padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px}
+  .res:hover{background:#f6f7f9}
+  .res .yr-tag{color:var(--accent2);font-weight:600;margin-right:8px}
+  .res .snip{color:#374151;display:block;margin-top:3px}
+  .search-wrap{position:relative}
+  .empty{color:var(--muted);text-align:center;margin-top:80px}
+  .note{background:#fffbe6;border:1px solid #fde68a;color:#92400e;padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>伯克希尔·哈撒韦股东大会 · 巴菲特 &amp; 芒格问答全文</h1>
+  <p id="subtitle">加载中…</p>
+</header>
+<div class="layout">
+  <aside>
+    <div class="search">
+      <div class="search-wrap">
+        <input id="q" type="text" placeholder="搜索关键词，如 能力圈 / 浮存金 / AI / 可口可乐 …" autocomplete="off">
+        <div class="results" id="results"></div>
+      </div>
+    </div>
+    <div class="meta" id="meta"></div>
+    <div class="years" id="years"></div>
+  </aside>
+  <main id="main">
+    <div class="empty">从左侧选择年份，或在上方搜索。</div>
+  </main>
+</div>
+
+<script>
+let CORPUS = [];
+const $ = s => document.querySelector(s);
+const yearsEl = $('#years'), mainEl = $('#main'), qEl = $('#q'), resEl = $('#results'), metaEl = $('#meta');
+
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function escapeRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+
+function renderLine(line, q){
+  const e = esc(line);
+  let hl = q ? e.replace(new RegExp('('+escapeRe(q)+')','gi'),'<mark>$1</mark>') : e;
+  if(/^###\s+/.test(line)) return '<h3>'+hl.replace(/^###\s+/,'')+'</h3>';
+  if(/^##\s+/.test(line))  return '<h2>'+hl.replace(/^##\s+/,'')+'</h2>';
+  if(/^#\s+/.test(line))   return '<h1>'+hl.replace(/^#\s+/,'')+'</h1>';
+  if(/^>\s?/.test(line))   return '<blockquote>'+hl.replace(/^>\s?/,'')+'</blockquote>';
+  if(line.trim()==='')     return '';
+  return '<p>'+hl+'</p>';
+}
+
+function render(text, q){
+  const lines = text.split('\n');
+  let html = '';
+  for(const ln of lines){ html += renderLine(ln, q); }
+  return html;
+}
+
+function show(year){
+  const rec = CORPUS.find(r=>r.year===year);
+  if(!rec) return;
+  document.querySelectorAll('.yr').forEach(el=>el.classList.toggle('active', el.dataset.year===year));
+  let head = '';
+  if(rec.lang==='en') head = '<div class="note">本篇为英文（Brown Advisory 编辑笔记，非逐字全文）。其余年份为中文逐字译本。</div>';
+  mainEl.innerHTML = '<div class="doc">'+head+render(rec.text, qEl.value.trim())+'</div>';
+  mainEl.scrollTop = 0;
+  $('#subtitle').textContent = `共 ${CORPUS.length} 篇 · 约 ${(CORPUS.reduce((a,r)=>a+r.text.length,0)/10000).toFixed(0)} 万字符 · 当前：${year}（${rec.lang==='zh'?'中文':'英文'}）`;
+}
+
+function buildYears(){
+  yearsEl.innerHTML = '';
+  for(const r of CORPUS){
+    const d = document.createElement('div');
+    d.className='yr'; d.dataset.year=r.year;
+    d.innerHTML = `<span>${r.year}</span><span class="tag ${r.lang==='en'?'en':''}">${r.lang==='zh'?'中文':'英文'}</span>`;
+    d.onclick = ()=>show(r.year);
+    yearsEl.appendChild(d);
+  }
+}
+
+function doSearch(){
+  const q = qEl.value.trim();
+  if(q.length < 1){ resEl.classList.remove('show'); resEl.innerHTML=''; return; }
+  const re = new RegExp(escapeRe(q),'gi');
+  let html=''; let count=0;
+  for(const r of CORPUS){
+    const matches = [...r.text.matchAll(re)];
+    if(!matches.length) continue;
+    const shown = matches.slice(0,3);
+    for(const m of shown){
+      count++;
+      const i = m.index;
+      const start = Math.max(0, i-40), end = Math.min(r.text.length, i+120);
+      let snip = r.text.slice(start,end).replace(/\n+/g,' ');
+      snip = esc(snip).replace(new RegExp('('+escapeRe(q)+')','gi'),'<mark>$1</mark>');
+      html += `<div class="res" data-year="${r.year}"><span class="yr-tag">${r.year} · ${r.lang==='zh'?'中':'EN'}</span>${snip}</div>`;
+    }
+  }
+  resEl.innerHTML = html || `<div class="res">无匹配结果</div>`;
+  resEl.classList.add('show');
+  metaEl.textContent = `匹配 ${count} 处`;
+  resEl.querySelectorAll('.res[data-year]').forEach(el=>{
+    el.onclick = ()=>{ show(el.dataset.year); resEl.classList.remove('show'); };
+  });
+}
+
+qEl.addEventListener('input', doSearch);
+qEl.addEventListener('focus', ()=>{ if(qEl.value.trim()) doSearch(); });
+document.addEventListener('click', e=>{ if(!e.target.closest('.search-wrap')) resEl.classList.remove('show'); });
+
+fetch('corpus.json').then(r=>r.json()).then(data=>{
+  CORPUS = data.sort((a,b)=>a.year<b.year?-1:1);
+  buildYears();
+  metaEl.textContent = `共 ${CORPUS.length} 篇`;
+  $('#subtitle').textContent = `共 ${CORPUS.length} 篇 · 约 ${(CORPUS.reduce((a,r)=>a+r.text.length,0)/10000).toFixed(0)} 万字符`;
+  if(CORPUS.length) show(CORPUS[CORPUS.length-1].year);
+}).catch(err=>{
+  mainEl.innerHTML = '<div class="empty">无法加载 corpus.json。<br>请确认本页面由 GitHub Pages 或本地服务器（<code>http://localhost:8000/</code>）提供。</div>';
+});
+</script>
+</body>
+</html>
