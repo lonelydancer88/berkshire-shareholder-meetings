@@ -65,7 +65,8 @@ berkshire_meetings/
 
 `letters/index.html` 收录 **1977–2024 共 48 封**巴菲特致股东信，英文原文：
 
+- `letters/YYYY.html`：每年一个 HTML 阅读页，正文全文可在线浏览，页内可跳相邻年份或下载 PDF。
 - `letters/YYYY.pdf`：每年一个 PDF，从合并版按书签拆出。
 - `letters/Berkshire_Hathaway_Letters_1977-2024.pdf`：全集合并版，956 页，带逐年书签。
-- 来源：`berkshirehathaway.com/letters/`。1977–1997 年官网原为 HTML，已转为 PDF；1998–2024 年为官网 PDF 原文件。
+- 来源：`berkshirehathaway.com/letters/`。1977–1997 保留官网原始 HTML 结构；1998–2024 从官网 PDF 的文本层提取，段落与点线表格按版式还原。
 - 原始信件版权归 Berkshire Hathaway Inc. 所有，仅供个人学习研究。
