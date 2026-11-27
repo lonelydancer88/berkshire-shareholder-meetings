@@ -1006,5 +1006,96 @@ $ 117,470</pre>
   </article>
 </main>
 <div class="bottom"><a href="index.html">← 返回全部 48 封股东信</a></div>
+<style>
+.rb-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;background:#23272e;color:#fff;border-radius:10px;padding:10px 14px;font-size:13px;display:flex;gap:16px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.22);max-width:90vw}
+.rb-toast a{color:#ffd9d6;text-decoration:none;font-weight:600;white-space:nowrap}
+.rb-badge{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:10px;background:#fff0ee;color:#b42318;font-size:11px;font-weight:600;white-space:nowrap}
+.rb-badge.done{background:#e8f5e9;color:#2e7d32}
+.rb-resume{max-width:1100px;margin:0 auto;padding:12px 20px;background:#fff8f5;border-bottom:1px solid #f0d9d3;display:flex;gap:16px;align-items:center;justify-content:space-between;font-size:14px}
+.rb-resume a{color:#b42318;text-decoration:none;font-weight:700;white-space:nowrap}
+</style>
+<script>
+(function(){
+  var KEY='brk-read-v1';
+  var store={};
+  try{ store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+  function norm(){ return location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,''); }
+  var path=norm();
+  var cards=document.querySelectorAll('.grid .card');
+  var isIndex=cards.length>0;
+  function pct(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(h<=0) return 1;
+    return Math.max(0,Math.min(1,window.scrollY/h));
+  }
+
+  if(!isIndex){
+    try{ history.scrollRestoration='manual'; }catch(e){}
+    var rec=store[path];
+    var ticking=false;
+    function snap(){ store[path]={p:pct(),t:Date.now()}; save(); }
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){ snap(); ticking=false; });
+    },{passive:true});
+    window.addEventListener('pagehide',snap);
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) snap(); });
+
+    function showToast(percent){
+      if(document.querySelector('.rb-toast')) return;
+      var d=document.createElement('div');
+      d.className='rb-toast';
+      d.innerHTML='<span>已恢复上次读到 '+percent+'%</span><a href="#" id="rb-top">从头开始</a>';
+      document.body.appendChild(d);
+      var a=document.getElementById('rb-top');
+      if(a) a.addEventListener('click',function(e){
+        e.preventDefault();
+        window.__rbReset=true; window.scrollTo(0,0);
+        if(store[path]){ store[path].p=0; save(); }
+        d.remove();
+      });
+      setTimeout(function(){ if(d.parentNode) d.remove(); },9000);
+    }
+    function restore(){
+      if(window.__rbReset) return;
+      if(!rec || typeof rec.p!=='number' || rec.p<=0.02 || rec.p>=0.995) return;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      if(h<=0) return;
+      window.scrollTo(0,Math.round(rec.p*h));
+      showToast(Math.round(rec.p*100));
+    }
+    var tries=0;
+    function attempt(){ restore(); if(++tries<6) setTimeout(attempt,140); }
+    if(document.readyState==='complete') attempt(); else window.addEventListener('load',attempt);
+    setTimeout(attempt,50);
+  } else {
+    var newest=null;
+    var base=path.replace(/\/$/,'');
+    cards.forEach(function(card){
+      var href=card.getAttribute('href')||'';
+      if(!/\d{4}\.html$/.test(href)) return;
+      var k=base+'/'+href;
+      var r=store[k];
+      if(!r || typeof r.p!=='number' || r.p<=0.005) return;
+      var p=Math.round(r.p*100);
+      var badge=document.createElement('span');
+      badge.className='rb-badge'+(p>=98?' done':'');
+      badge.textContent=p>=98?'已读完':'读到 '+p+'%';
+      var st=card.querySelector('.st');
+      if(st) st.appendChild(badge); else card.appendChild(badge);
+      if(!newest || (r.t||0)>newest.t) newest={k:k,t:r.t||0,p:p};
+    });
+    if(newest){
+      var bar=document.createElement('div');
+      bar.className='rb-resume';
+      var name=newest.k.split('/').pop().replace('.html','');
+      bar.innerHTML='<span>上次读到 <b>'+name+'</b> · '+newest.p+'%</span><a href="'+newest.k.split('/').pop()+'">继续阅读 →</a>';
+      document.body.insertBefore(bar,document.body.firstChild);
+    }
+  }
+})();
+</script>
+
 </body>
 </html>
