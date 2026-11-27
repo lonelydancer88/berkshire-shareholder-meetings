@@ -2,6 +2,8 @@
 
 历年伯克希尔股东大会（shareholder meeting）问答环节全文合集，以巴菲特（Warren Buffett）与芒格（Charlie Munger）的发言为主。
 
+> 站内含两个附加板块：[历年股东信（1977–2024，48 封，英文原文）](letters/index.html) · [公众号精选（35 篇）](gzh/index.html)
+
 ## 概览
 
 - **覆盖范围**：1985、1986、1987（早期会议，Kingswell 译本）+ **1994–2025 连续 32 年**
@@ -58,3 +60,12 @@ berkshire_meetings/
 
 - **1988–1993**：源仓库未提供任何译本，故未收录。
 - **2025 年**：逐字全文至今无干净的单文件来源（中文译本分散在雪球多页、可下载 PDF 仅为编辑笔记），收录的是编辑笔记的中文翻译而非逐字转录。
+
+## 历年股东信（letters/）
+
+`letters/index.html` 收录 **1977–2024 共 48 封**巴菲特致股东信，英文原文：
+
+- `letters/YYYY.pdf`：每年一个 PDF，从合并版按书签拆出。
+- `letters/Berkshire_Hathaway_Letters_1977-2024.pdf`：全集合并版，956 页，带逐年书签。
+- 来源：`berkshirehathaway.com/letters/`。1977–1997 年官网原为 HTML，已转为 PDF；1998–2024 年为官网 PDF 原文件。
+- 原始信件版权归 Berkshire Hathaway Inc. 所有，仅供个人学习研究。

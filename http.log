@@ -1,0 +1,4 @@
+::ffff:127.0.0.1 - - [27/Nov/2026 21:45:20] "GET /letters/index.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [27/Nov/2026 21:45:20] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [27/Nov/2026 21:45:21] "GET /letters/2024.pdf HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [27/Nov/2026 21:45:21] "GET /letters/Berkshire_Hathaway_Letters_1977-2024.pdf HTTP/1.1" 200 -
