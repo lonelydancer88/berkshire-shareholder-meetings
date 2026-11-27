@@ -2,7 +2,7 @@
 
 历年伯克希尔股东大会（shareholder meeting）问答环节全文合集，以巴菲特（Warren Buffett）与芒格（Charlie Munger）的发言为主。
 
-> 站内含两个附加板块：[历年股东信（1977–2024，48 封，英文原文）](letters/index.html) · [公众号精选（35 篇）](gzh/index.html)
+> 站内含三个附加板块：[巴菲特历年股东信（1977–2024，48 封）](letters/index.html) · [贝佐斯致股东信（1997–2020，24 封）](bezos/index.html) · [公众号精选（35 篇）](gzh/index.html)
 
 ## 概览
 
@@ -70,3 +70,13 @@ berkshire_meetings/
 - `letters/Berkshire_Hathaway_Letters_1977-2024.pdf`：全集合并版，956 页，带逐年书签。
 - 来源：`berkshirehathaway.com/letters/`。1977–1997 保留官网原始 HTML 结构；1998–2024 从官网 PDF 的文本层提取，段落与点线表格按版式还原。
 - 原始信件版权归 Berkshire Hathaway Inc. 所有，仅供个人学习研究。
+
+## 贝佐斯致股东信（bezos/）
+
+`bezos/index.html` 收录 **1997–2020 共 24 封**贝佐斯亲笔撰写的亚马逊致股东信，英文原文（2021 年起由 Andy Jassy 接笔，不在收录范围）：
+
+- `bezos/YYYY.html`：每年一个 HTML 阅读页，正文全文可在线浏览，页内可跳相邻年份或下载 PDF。
+- `bezos/pdf/YYYY.pdf`：每年一个 PDF 原文。
+- `bezos/Bezos_Shareholder_Letters_1997-2020.pdf`：全集合并版，165 页，带逐年书签。
+- 来源：1997–2019 取自 amazonshareholderletters.com；2020 年取自亚马逊官方 aboutamazon.com 正文（该站未收录 2020 年 PDF）。
+- 原始信件版权归 Amazon.com, Inc. 及 Jeff Bezos 所有，仅供个人学习研究。
