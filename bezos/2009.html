@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>2009 · Jeff Bezos Letter to Shareholders</title>
 <style>
 :root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
@@ -29,15 +30,31 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .body strong{font-weight:700}
 .bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
 .bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2008.html">← 2008</a><a href="2010.html">2010 →</a><a href="2009.pdf" target="_blank" rel="noopener">PDF 原文 ↗</a><span class="sp"></span></div></div>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2008.html">← 2008</a><a href="2010.html">2010 →</a><a href="2009.pdf" rel="noopener" target="_blank">PDF 原文 ↗</a><span class="sp"></span></div></div>
 <main class="letter">
-  <h1>Jeff Bezos · 2009</h1>
-  <p class="sub">Letter to Shareholders · Amazon.com, Inc.</p>
-  <p class="src">来源：<a href="https://www.amazonshareholderletters.com/letters/2009-Amazon-Letter-to-Shareholders.pdf" target="_blank" rel="noopener">amazonshareholderletters.com</a> · 2020 年来自 <a href="https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders" target="_blank" rel="noopener">aboutamazon.com</a></p>
-  <article class="body">
+<h1>Jeff Bezos · 2009</h1>
+<p class="sub">Letter to Shareholders · Amazon.com, Inc.</p>
+<p class="src">来源：<a href="https://www.amazonshareholderletters.com/letters/2009-Amazon-Letter-to-Shareholders.pdf" rel="noopener" target="_blank">amazonshareholderletters.com</a> · 2020 年来自 <a href="https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders" rel="noopener" target="_blank">aboutamazon.com</a></p>
+<article class="body">
 <p>To our shareowners:</p>
 <p>The financial results for 2009 reflect the cumulative effect of 15 years of customer experience improvements: increasing selection, speeding delivery, reducing cost structure so we can afford to offer customers ever-lower prices, and many others. This work has been done by a large number of smart, relentless, customer-devoted people across all areas of the company. We are proud of our low prices, our reliable delivery, and our in-stock position on even obscure and hard-to-find items. We also know that we can still be much better, and we’re dedicated to improving further.</p>
 <p>Some notable highlights from 2009:</p>
@@ -104,7 +121,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
 <p>We now know vastly more about online commerce than when Amazon.com was founded, but we still have so much to learn. Though we are optimistic, we must remain vigilant and maintain a sense of urgency. The challenges and hurdles we will face to make our long-term vision for Amazon.com a reality are several: aggressive, capable, well-funded competition; considerable growth challenges and execution risk; the risks of product and geographic expansion; and the need for large continuing investments to meet an expanding market opportunity. However, as we’ve long said, online bookselling, and online commerce in general, should prove to be a very large market, and it’s likely that a number of companies will see significant benefit. We feel good about what we’ve done, and even more excited about what we want to do.</p>
 <p>1997 was indeed an incredible year. We at Amazon.com are grateful to our customers for their business and trust, to each other for our hard work, and to our shareholders for their support and encouragement.</p>
 <p>Jeffrey P. Bezos Founder and Chief Executive Officer Amazon.com, Inc.</p>
-  </article>
+</article>
 </main>
 <div class="bottom"><a href="index.html">← 返回全部 24 封股东信</a></div>
 <style>
@@ -197,6 +214,5 @@ body{margin:0;background:var(--bg);color:var(--ink);
   }
 })();
 </script>
-
 </body>
 </html>

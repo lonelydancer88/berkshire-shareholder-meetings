@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>2020 · Jeff Bezos Letter to Shareholders</title>
 <style>
 :root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
@@ -29,15 +30,31 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .body strong{font-weight:700}
 .bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
 .bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2019.html">← 2019</a><a href="2020.pdf" target="_blank" rel="noopener">PDF 原文 ↗</a><span class="sp"></span></div></div>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2019.html">← 2019</a><a href="2020.pdf" rel="noopener" target="_blank">PDF 原文 ↗</a><span class="sp"></span></div></div>
 <main class="letter">
-  <h1>Jeff Bezos · 2020</h1>
-  <p class="sub">Letter to Shareholders · Amazon.com, Inc.</p>
-  <p class="src">来源：<a href="https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders" target="_blank" rel="noopener">amazonshareholderletters.com</a> · 2020 年来自 <a href="https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders" target="_blank" rel="noopener">aboutamazon.com</a></p>
-  <article class="body">
+<h1>Jeff Bezos · 2020</h1>
+<p class="sub">Letter to Shareholders · Amazon.com, Inc.</p>
+<p class="src">来源：<a href="https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders" rel="noopener" target="_blank">amazonshareholderletters.com</a> · 2020 年来自 <a href="https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders" rel="noopener" target="_blank">aboutamazon.com</a></p>
+<article class="body">
 <p>To our shareowners:</p>
 <p>In Amazon’s 1997 letter to shareholders, our first, I talked about our hope to create an “enduring franchise,” one that would reinvent what it means to serve customers by unlocking the internet’s power. I noted that Amazon had grown from having 158 employees to 614, and that we had surpassed 1.5 million customer accounts. We had just gone public at a split-adjusted stock price of $1.50 per share. I wrote that it was Day 1.</p>
 <p>We’ve come a long way since then, and we are working harder than ever to serve and delight customers. Last year, we hired 500,000 employees and now directly employ 1.3 million people around the world. We have more than 200 million Prime members worldwide. More than 1.9 million small and medium-sized businesses sell in our store, and they make up close to 60% of our retail sales. Customers have connected more than 100 million smart home devices to Alexa. Amazon Web Services serves millions of customers and ended 2020 with a $50 billion annualized run rate. In 1997, we hadn’t invented Prime, Marketplace, Alexa, or AWS. They weren’t even ideas then, and none was preordained. We took great risk with each one and put sweat and ingenuity into each one.</p>
@@ -115,7 +132,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
 <p>To all of you: be kind, be original, create more than you consume, and never, never, never let the universe smooth you into your surroundings. It remains Day 1.</p>
 <p>Sincerely,</p>
 <p>Jeffrey P. Bezos</p>
-  </article>
+</article>
 </main>
 <div class="bottom"><a href="index.html">← 返回全部 24 封股东信</a></div>
 <style>
@@ -208,6 +225,5 @@ body{margin:0;background:var(--bg);color:var(--ink);
   }
 })();
 </script>
-
 </body>
 </html>

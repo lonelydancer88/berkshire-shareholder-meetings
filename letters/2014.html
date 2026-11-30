@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>2014 · Berkshire Hathaway Chairman's Letter</title>
 <style>
 :root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
@@ -37,15 +38,31 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .body em{font-style:italic}
 .bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
 .bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2013.html">← 2013</a><a href="2015.html">2015 →</a><a href="2014.pdf" target="_blank" rel="noopener">PDF 原文 ↗</a><span class="sp"></span></div></div>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2013.html">← 2013</a><a href="2015.html">2015 →</a><a href="2014.pdf" rel="noopener" target="_blank">PDF 原文 ↗</a><span class="sp"></span></div></div>
 <main class="letter">
-  <h1>Berkshire Hathaway Inc. · 2014</h1>
-  <p class="sub">Chairman's Letter to Shareholders</p>
-  <p class="src">本页文字提取自官网 PDF 原文件。来源：<a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">berkshirehathaway.com</a></p>
-  <article class="body">
+<h1>Berkshire Hathaway Inc. · 2014</h1>
+<p class="sub">Chairman's Letter to Shareholders</p>
+<p class="src">本页文字提取自官网 PDF 原文件。来源：<a href="https://www.berkshirehathaway.com/letters/letters.html" rel="noopener" target="_blank">berkshirehathaway.com</a></p>
+<article class="body">
 <p>Berkshire’s Performance vs. the S&amp;P 500</p>
 <h3>Annual Percentage Change</h3>
 <p>in Per-Share Book Value of</p>
@@ -1003,7 +1020,7 @@ $ 117,470</pre>
 <p>I believe that versions of the Berkshire system should be tried more often elsewhere and that the worst attributes of bureaucracy should much more often be treated like the cancers they so much resemble. A good example of bureaucracy fixing was created by George Marshall when he helped win World War II by getting from Congress the right to ignore seniority in choosing generals.</p>
 <h3>Sincerely,</h3>
 <p>Charles T. Munger</p>
-  </article>
+</article>
 </main>
 <div class="bottom"><a href="index.html">← 返回全部 48 封股东信</a></div>
 <style>
@@ -1096,6 +1113,5 @@ $ 117,470</pre>
   }
 })();
 </script>
-
 </body>
 </html>

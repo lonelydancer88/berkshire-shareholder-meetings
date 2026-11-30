@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>2003 · Berkshire Hathaway Chairman's Letter</title>
 <style>
 :root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
@@ -37,16 +38,32 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .body em{font-style:italic}
 .bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
 .bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2002.html">← 2002</a><a href="2004.html">2004 →</a><a href="2003.pdf" target="_blank" rel="noopener">PDF 原文 ↗</a><span class="sp"></span></div></div>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="2002.html">← 2002</a><a href="2004.html">2004 →</a><a href="2003.pdf" rel="noopener" target="_blank">PDF 原文 ↗</a><span class="sp"></span></div></div>
 <main class="letter">
-  <h1>Berkshire Hathaway Inc. · 2003</h1>
-  <p class="sub">Chairman's Letter to Shareholders</p>
-  <p class="src">本页文字提取自官网 PDF 原文件。来源：<a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">berkshirehathaway.com</a></p>
-  <article class="body">
-<p>Note: The following table appears in the printed Annual Report on the facing page of the Chairman&#x27;s Letter and is referred to in that letter.</p>
+<h1>Berkshire Hathaway Inc. · 2003</h1>
+<p class="sub">Chairman's Letter to Shareholders</p>
+<p class="src">本页文字提取自官网 PDF 原文件。来源：<a href="https://www.berkshirehathaway.com/letters/letters.html" rel="noopener" target="_blank">berkshirehathaway.com</a></p>
+<article class="body">
+<p>Note: The following table appears in the printed Annual Report on the facing page of the Chairman's Letter and is referred to in that letter.</p>
 <p>Berkshire’s Corporate Performance vs. the S&amp;P 500</p>
 <pre>Annual Percentage Change
 in Per-Share
@@ -264,7 +281,7 @@ Overall Gain — 1964-2003
 259,485
 4,743</pre>
 <p>Notes: Data are for calendar years with these exceptions: 1965 and 1966, year ended 9/30; 1967, 15 months ended 12/31.</p>
-<p>Starting in 1979, accounting rules required insurance companies to value the equity securities they hold at market rather than at the lower of cost or market, which was previously the requirement. In this table, Berkshire&#x27;s results through 1978 have been restated to conform to the changed rules. In all other respects, the results are calculated using the numbers originally reported.</p>
+<p>Starting in 1979, accounting rules required insurance companies to value the equity securities they hold at market rather than at the lower of cost or market, which was previously the requirement. In this table, Berkshire's results through 1978 have been restated to conform to the changed rules. In all other respects, the results are calculated using the numbers originally reported.</p>
 <p>The S&amp;P 500 numbers are pre-tax whereas the Berkshire numbers are after-tax. If a corporation such as Berkshire were simply to have owned the S&amp;P 500 and accrued the appropriate taxes, its results would have lagged the S&amp;P 500 in years when that index showed a positive return, but would have exceeded the S&amp;P in years when the index showed a negative return. Over the years, the tax costs would have caused the aggregate lag to be substantial.</p>
 <p>BERKSHIRE HATHAWAY INC.</p>
 <p>To the Shareholders of Berkshire Hathaway Inc.:</p>
@@ -764,7 +781,7 @@ $4,129</pre>
 <p>We will have a special reception on Saturday afternoon from 4:00 to 5:00 for shareholders who come from outside of North America. Every year our meeting draws many people from around the globe, and Charlie and I want to be sure we personally meet those who have come so far. Any shareholder who comes from other than the U.S. or Canada will be given special credentials and instructions for attending this function.</p>
 <p>Charlie and I have a great time at the annual meeting. And you will, too. So join us at the Qwest for our annual Woodstock for Capitalists.</p>
 <p>Warren E. Buffett February 27, 2004 Chairman of the Board</p>
-  </article>
+</article>
 </main>
 <div class="bottom"><a href="index.html">← 返回全部 48 封股东信</a></div>
 <style>
@@ -857,6 +874,5 @@ $4,129</pre>
   }
 })();
 </script>
-
 </body>
 </html>
