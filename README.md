@@ -63,13 +63,13 @@ berkshire_meetings/
 
 ## 历年股东信（letters/）
 
-`letters/index.html` 收录 **1977–2024 共 48 封**巴菲特致股东信，英文原文：
+`letters/index.html` 收录 **1977–2024 共 48 封**巴菲特致股东信，逐段中英对照：
 
-- `letters/YYYY.html`：每年一个 HTML 阅读页，正文全文可在线浏览，页内可跳相邻年份或下载 PDF。
+- `letters/YYYY.html`：每年一个 HTML 阅读页，英文原文与中文译文逐段对照，页顶可切换「中英对照 / 英文 / 中文」；页内可跳相邻年份或下载 PDF。
 - `letters/YYYY.pdf`：每年一个 PDF，从合并版按书签拆出。
 - `letters/Berkshire_Hathaway_Letters_1977-2024.pdf`：全集合并版，956 页，带逐年书签。
-- 来源：`berkshirehathaway.com/letters/`。1977–1997 保留官网原始 HTML 结构；1998–2024 从官网 PDF 的文本层提取，段落与点线表格按版式还原。
-- 原始信件版权归 Berkshire Hathaway Inc. 所有，仅供个人学习研究。
+- 来源：英文原文取自 `berkshirehathaway.com/letters/`（1977–1997 为官网 HTML，1998–2024 为官网 PDF 文本层）。中文译文取自 [Yestoday](https://github.com/cdsunxiaoxiao/Yestoday)（1977–2023，芒格书院共读群友等译）与 [yapex/warren_buffett_wiki](https://github.com/yapex/warren_buffett_wiki)（2024）；部分年份译本本身有节选，阅读页已注明来源。
+- 原始信件版权归 Berkshire Hathaway Inc. 所有；译文版权归各译者所有，仅供个人学习研究。
 
 ## 贝佐斯致股东信（bezos/）
 
