@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>1967 · Berkshire Hathaway Letter to Shareholders</title>
+<style>
+:root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+     line-height:1.65}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:16px 20px}
+.top .wrap{max-width:860px;margin:0 auto;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.top a{color:var(--accent2);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top .sp{flex:1}
+.letter{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+.letter h1{font-size:26px;margin:0 0 4px;letter-spacing:.2px}
+.letter .sub{color:var(--muted);font-size:14px;margin:0 0 6px}
+.letter .src{color:var(--muted);font-size:12px;margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.letter .src a{color:var(--accent2);text-decoration:none}
+.body{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.78;color:#1c1f24}
+.body p{margin:0 0 1.05em;text-align:justify;hyphens:auto}
+.body h2,.body h3{font-family:Georgia,"Times New Roman",serif;text-align:center;font-weight:700;
+                  margin:1.8em 0 .9em;font-size:19px}
+.body h3{font-size:16px}
+.body .rule{text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.6em 0;font-family:Georgia,serif}
+.body pre{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:12.5px;
+          line-height:1.45;white-space:pre;overflow-x:auto;background:#f3f1ec;border:1px solid var(--line);
+          border-radius:8px;padding:14px 16px;margin:1.2em 0}
+.body table{border-collapse:collapse;margin:1.4em auto;font-family:Georgia,serif;font-size:13.5px;max-width:100%}
+.body td,.body th{border:1px solid #cfcbc2;padding:4px 8px;vertical-align:top;text-align:left}
+.body th{background:#f0eee8;font-weight:700}
+.body .ctr{text-align:center;font-family:Georgia,serif;font-weight:700;font-size:18px;margin:1.6em 0 .8em}
+.body strong{font-weight:700}
+.body em{font-style:italic}
+.bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
+.bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
+
+/* brk-bilingual-v1 */
+.body .bi{margin:0 0 1.15em}
+.body .bi .en{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.7;
+              margin:0 0 .35em;text-align:justify;hyphens:auto}
+.body .bi .zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+              font-size:15px;line-height:1.8;color:#374151;margin:0;text-align:justify}
+.body .bi-head{margin:1.8em 0 .9em;text-align:center}
+.body .bi-head .en,.body .bi-head .zh{display:block}
+.body .bi-head .zh{font-family:-apple-system,"PingFang SC",sans-serif;font-size:15px;color:var(--muted);margin-top:2px}
+.body pre.bi-table{white-space:pre;overflow-x:auto;font-size:11px}
+body.lang-en .body .zh,body.lang-en .body .bi-head .zh{display:none}
+body.lang-zh .body .en,body.lang-zh .body .bi-head .en{display:none}
+body.lang-zh .body{font-size:16px}
+.langbar{max-width:860px;margin:0 auto;padding:10px 20px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.langbar span{color:var(--muted);margin-right:4px}
+.langbar button{font:inherit;padding:5px 12px;border:1px solid var(--line);background:#fff;color:var(--ink);
+                border-radius:14px;cursor:pointer}
+.langbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:640px){
+  .langbar{padding:10px 14px 0}
+  .body .bi .en{font-size:15.5px}
+  .body .bi .zh{font-size:15px}
+  .body pre.bi-table{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10.5px}
+}
+/* brk-table-v1 */
+.body .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
+.body table.bi-table{border-collapse:collapse;margin:0 auto;max-width:100%;
+  font-family:Georgia,"Times New Roman",serif;font-size:13px}
+.body table.bi-table th,.body table.bi-table td{border:1px solid #cfcbc2;
+  padding:5px 9px;vertical-align:top;white-space:nowrap}
+.body table.bi-table th{background:#f0eee8;font-weight:700;white-space:normal}
+.body table.bi-table .t-en{display:block}
+.body table.bi-table .t-zh{display:block;font-weight:400;margin-top:1px;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:.88em;color:var(--muted)}
+body.lang-en .body table.bi-table .t-zh,
+body.lang-zh .body table.bi-table .t-en{display:none}
+@media(max-width:640px){
+  .body table.bi-table{font-size:11.5px}
+  .body table.bi-table th,.body table.bi-table td{padding:4px 6px}
+  .body table.bi-table .t-zh{font-size:11px}
+}
+.body .sig{text-align:right}.body .sig .en,.body .sig .zh{text-align:right}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="1966.html">← 1966</a><a href="1968.html">1968 →</a><a href="../letters/index.html">1977–2024 →</a><a href="https://berkshireletters.com/1967/letter" rel="noopener" target="_blank">英文来源 ↗</a><span class="sp"></span></div></div>
+<div class="langbar"><span>语言</span><button data-lang="both" type="button">中英对照</button><button data-lang="en" type="button">英文</button><button data-lang="zh" type="button">中文</button></div>
+<main class="letter">
+<h1>1967 · Berkshire Hathaway Letter to Shareholders</h1>
+<p class="sub">伯克希尔·哈撒韦致股东信 · 1967 · 查尔斯·A·蔡斯与肯尼思·V·蔡斯署名（沃伦·巴菲特执笔）</p>
+<p class="src">March 8, 1968 · 英文原文：<a href="https://berkshireletters.com/1967/letter" rel="noopener" target="_blank">The Berkshire Archive</a> · 中文译文：<a href="https://an-cheon.github.io/posts/buffett-berkshire-1967/" rel="noopener" target="_blank">An Cheon 译本</a> · 沃伦·巴菲特执笔</p>
+</main>
+<div class="body" style="max-width:860px;margin:0 auto;padding:0 20px 60px">
+<div class="bi-head"><div class="en">To the Stockholders of Berkshire Hathaway Inc.:</div><div class="zh">致伯克希尔·哈撒韦公司全体股东：</div></div>
+<div class="bi"><div class="en">The Company has adopted a calendar year for accounting purposes. This new calendar year end substitutes for the previous September 30 year end. The change was effective December 30, 1967. This report covers the fifteen months ended December 30, 1967.</div><div class="zh">公司已将会计年度改为日历年度，取代原来以每年9月30日为财年结束日的惯例。此次变更自1967年12月30日起生效。本报告涵盖截至1967年12月30日的十五个月。</div></div>
+<div class="bi-head"><div class="en">TEXTILE OPERATIONS</div><div class="zh">纺织业务</div></div>
+<div class="bi-head"><div class="en">FISCAL YEAR ENDED SEPTEMBER 30, 1967</div><div class="zh">截至1967年9月30日的财年经营情况</div></div>
+<div class="bi-head"><div class="en">Sales</div><div class="zh">销售</div></div>
+<div class="bi"><div class="en">Total sales showed a decline from $49.4 million in fiscal 1966 to $39 million in fiscal 1967. The cause of the drop in dollar volume was a combination of a decrease in yardage demand in all divisions and a sharp drop in prices in all areas except the Home Fabrics Division. Although sales and profits of our Home Fabrics Division were down substantially, this area demonstrated the greatest resistance to the depressed conditions of the textile markets in which we operate. Berkshire Hathaway does not produce coarse goods such as heavy ducks, which is the segment of the textile business that was the strongest in 1967.</div><div class="zh">总体销售额呈下滑态势，从1966财年的4,940万美元降至1967财年的3,900万美元。销售额下降的原因有二：其一，各业务部门的码数需求普遍萎缩；其二，除家用纺织品部门外，所有产品线价格均大幅下跌。家用纺织品部门的营业额与利润虽然也有所下降，但在我们所处的纺织市场低迷环境中，这一板块表现出了最强的抗压能力。伯克希尔·哈撒韦 (Berkshire Hathaway) 不生产重型帆布之类的粗制品——而那恰恰是1967年表现最为强劲的纺织细分市场。</div></div>
+<div class="bi"><div class="en">During the year, we curtailed our production about 15 per cent in an attempt to avoid building inventories. We maintained satisfactory inventory levels but our curtailment resulted in the loss of certain categories of skilled help which will be required if we are to fully utilize our plant capacity. Therefore, abnormally high training costs will be incurred before we again run full.</div><div class="zh">本财年中，为避免库存积压，我们削减了约15%的产能。库存水平维持得令人满意，但减产使我们流失了若干类别的熟练技工，而这些人力恰恰是未来充分利用工厂产能所必需的。因此，在重新满负荷运转之前，我们将不可避免地承担较高的培训成本。</div></div>
+<div class="bi"><div class="en">By the end of the fiscal year, there was some indication that the general textile market was improving with the exception of that for our fine combed lawns, which we manufacture at our King Philip D Division in Warren, Rhode Island. This fabric remained in poor demand, with depressed prices throughout the year. A market survey indicated that the demand for cotton lawn fabrics was gradually being displaced by a demand for polyester blend fabrics.</div><div class="zh">到本财年结束时，整体纺织市场出现了一些回暖迹象，唯独我们位于罗得岛州沃伦市 (Warren, Rhode Island) 菲利普国王工厂D分厂 (King Philip D Division) 所生产的精梳棉面料除外——这类面料全年需求低迷、价格持续走软。一项市场调查显示，消费者对纯棉精梳面料的需求正在逐步被涤棉混纺面料所取代。</div></div>
+<div class="bi"><div class="en">On the positive side, we expanded our Home Fabrics products line into a wider variety of fabrics and also expanded our sales force in this area. In addition to this, we started an Apparel Fabrics Division, selling finished yarn-dyed box loom goods into the womens apparel market. Both of these moves were part of our general policy of attempting to establish product lines away from areas of direct competition with staple fabric producers. We intend to further implement this policy.</div><div class="zh">从积极的方面看，我们将家用纺织品的产品线拓展至更多种类的面料，并扩充了该领域的销售队伍。此外，我们还新设了服装面料部门，将梭箱织机生产的色织成品销往女装市场。这两项举措都是我们整体策略的组成部分——我们的目标是在与主流面料生产商的正面竞争之外，开辟属于自己的产品线。未来我们将继续推进这一方向。</div></div>
+<div class="bi-head"><div class="en">Manufacturing Operation</div><div class="zh">生产制造</div></div>
+<div class="bi"><div class="en">Because of reduced levels of production, smaller individual orders, and more frequent loom shifts, manufacturing costs were materially higher than in the last several years. A return to full operation should correct this situation to a great extent. Although product development and diversification of fabrics will result in higher manufacturing costs, these higher costs should be more than offset by higher prices for the fabrics and result in greater profits.</div><div class="zh">由于产量下降、单笔订单变小、织机换型更频繁，制造成本较过去几年明显偏高。恢复满负荷生产应能在很大程度上改善这一状况。虽然产品开发与面料多元化本身会带来更高的制造成本，但这部分成本应当能被面料较高的售价所覆盖，最终实现更高的利润。</div></div>
+<div class="bi-head"><div class="en">Labor Relations</div><div class="zh">劳工关系</div></div>
+<div class="bi"><div class="en">Labor relations remain satisfactory. Our labor contract will carry us through until April of 1969. A general wage rate increase is called for by this contract in April of 1968. The current labor market is a difficult one, as for most industries, with relatively fewer job applications being received from persons possessing the requisite training and skills.</div><div class="zh">劳资关系继续保持令人满意的状态。我们现行的劳动合同将延续至1969年4月，合同规定1968年4月将实施一次整体工资上调。目前的劳动力市场形势与大多数行业一样不容乐观——能够满足所需培训与技能要求的求职者越来越少。</div></div>
+<div class="bi-head"><div class="en">THREE MONTHS ENDED DECEMBER 30, 1967</div><div class="zh">1967年第四季度情况（截至1967年12月30日的三个月）</div></div>
+<div class="bi"><div class="en">This quarter showed a very definitive increase in demand in all divisions except King Philip D. We operated at close to normal levels, with some equipment idle only because of our inability to quickly obtain and train sufficient people. Our new Apparel Fabrics Division was off to a good start and our Home Fabrics Division renewed its historical strong growth pattern. Based on current market conditions, we expect a significant improvement in textile operating profits during 1968. Our operating loss carryforward has been fully utilized and any future net profit we realize will be subject to normal federal income taxes.</div><div class="zh">本季度，除菲利普国王工厂D分厂外，各业务部门的需求均出现明显回升。公司运营已接近正常水平，部分设备闲置仅因无法及时招募和培训到足够的人手。新成立的服装面料部门开局良好，家用纺织品部门则恢复了历史上一贯强劲的增长势头。根据当前市场状况，我们预计1968年纺织业务的经营利润将有显著改善。此前积累的运营亏损已全部用完，未来产生的任何净利润都将按正常税率缴纳联邦所得税。</div></div>
+<div class="bi"><div class="en">The portion of our business which proved unsatisfactory was the cotton lawn business. As a result of a second market survey, it was decided to close the King Philip D Division in Warren, Rhode Island where these goods were manufactured. The plant was an efficient one for the manufacture of fine combed lawns, which, unfortunately, are no longer in any sort of demand. The equipment at this plant had little adaptability to other end products, thereby making a conversion attempt uneconomical. The decision to terminate operations was hastened by the very large increase in the cost of new crop cotton, which could not be reflected in increased finished product prices. Any loss from termination of operations at King Philip D will be reflected as incurred in 1968. At this point in time, we can only speculate as to the amount of this loss but we do not envision that it will exceed $1 million pre-tax.</div><div class="zh">唯一令人不满的业务是精梳棉面料。经过第二次市场调查后，我们决定关闭位于罗得岛州沃伦市、专门生产这类面料的菲利普国王工厂D分厂。这座工厂在生产精梳面料方面效率不低，但不幸的是市场对这类产品的需求已近乎消失。该工厂的设备对其他产品的适用性极为有限，改造转型在经济上并不合算。新棉花价格的大幅上涨更是加速了我们的关厂决定——成本上涨根本无法转嫁到成品价格上。D分厂停产带来的所有损失将在1968年的财务数据中体现。目前我们只能估算这笔损失的大致规模，但我们预计税前损失不会超过100万美元。</div></div>
+<div class="bi-head"><div class="en">INSURANCE SUBSIDIARIES</div><div class="zh">保险子公司</div></div>
+<div class="bi"><div class="en">We are highly pleased with the results of our insurance subsidiaries since their acquisition in March 1967. These two companies, National Indemnity Company and National Fire and Marine Insurance Company, continue under the very able management of Mr. Jack Ringwalt who has guided them since inception.</div><div class="zh">自1967年3月完成收购以来，保险子公司的业绩表现令我们非常满意。国民保险公司 (National Indemnity Company) 和国民火灾与海事保险公司 (National Fire and Marine Insurance Company) 这两家公司继续由杰克·林沃特先生 (Jack Ringwalt) 掌舵——他自公司创立之初便一直负责管理这两家企业。</div></div>
+<div class="bi"><div class="en">Gross premium volume increased only slightly during 1967, but termination of certain re-insurance arrangements resulted in a substantial gain in net premium volume. Underwriting was conducted at a good profit margin and investment income increased substantially, reflecting both a greater base of assets and the higher yields that prevailed throughout the year in the fixed income sector. All earnings of the insurance subsidiaries are being retained to build additional capital strength.</div><div class="zh">1967年，保费总额仅小幅增长，但由于终止了部分再保险安排，净保费收入实现了可观的提升。承保业务的利润率表现良好，投资收益也大幅增加，这既得益于更高的资产规模基础，也反映了固定收益市场全年普遍较高的收益率水平。保险子公司的全部收益均予以留存，以进一步增强资本实力。</div></div>
+<div class="bi"><div class="en">Our investment in the insurance companies reflects a first major step in our efforts to achieve a more diversified base of earning power. The success of this effort is indicated by the attainment of earnings in the subsidiaries during 1967 which substantially exceeded the earnings attributable to a larger capital investment in the textile business. We expect that there will be years in the future when the order of relative profitability is reversed, reflecting different stages in both the insurance and textile cycles. However, we believe it is an added factor of strength to have these two unrelated sources of earnings rather than to be solely exposed to the conditions of one industry, as heretofore.</div><div class="zh">我们对保险公司的投资，是我们努力实现盈利来源多元化的第一个重要步骤。这一努力的成效在1967年得到了印证：保险子公司创造的收益，大幅超过了资本投入规模更大的纺织业务所贡献的收益。我们预计，未来某些年份这两个业务板块的盈利能力排序可能会出现逆转，毕竟保险业和纺织业各有其自身的周期节律。但无论如何，拥有这两个互不相关的收益来源，比起过去仅依赖单一行业的局面，无疑是一项额外的优势所在。</div></div>
+<div class="bi-head"><div class="en">FUTURE OBJECTIVES</div><div class="zh">未来计划</div></div>
+<div class="bi"><div class="en">Management continues to be alert to opportunities to expand our operations in either the textile business, the insurance business or unrelated area. We feel it is essential that we not repeat the history of the 1956-1966 period, when over-all earnings on average invested capital of over $30 million were something less than zero. Our present liquid resources held in readily marketable common stocks are available for either acquisition of new businesses or for application toward greater profit opportunities in our present operations. In addition, we will not hesitate to borrow money to take advantage of attractive opportunities. Our goal is to obtain a reasonably stable and substantial level of earning power commensurate with the capital employed in the business.</div><div class="zh">管理层将持续关注扩大业务规模的机会，无论是在纺织业、保险业，还是与现有业务毫无关联的其他领域。我们深知，绝不能重蹈1956至1966年间的覆辙——那十年里，平均动用资本超过3,000万美元，而整体收益却不到零。我们目前持有的流动资产以可随时变现的普通股为主，既可用于收购新业务，也可用于在现有业务中把握更大的盈利机会。此外，若有吸引力的机会摆在眼前，我们绝不会对借款犹豫不决。我们的目标，是实现与公司所动用资本相称的、稳定而可观的盈利能力。</div></div>
+<div class="bi-head"><div class="en">Malcolm G. Chace, Jr. Chairman of the Board</div><div class="zh">Malcolm G. Chace, Jr.（马尔科姆·G·蔡斯二世）<br>董事长</div></div>
+<div class="bi-head"><div class="en">Kenneth V. Chace President</div><div class="zh">Kenneth V. Chace（肯尼思·V·蔡斯）<br>总裁</div></div>
+</div>
+<div class="bottom"><a href="index.html">← 返回早期信目录</a> · <a href="../index.html">回到主站</a></div>
+<script>
+(function(){
+  var KEY='brk-read-v1';
+  var store={};
+  try{ store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+  function norm(){ return location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,''); }
+  var path=norm();
+  var cards=document.querySelectorAll('.grid .card');
+  var isIndex=cards.length>0;
+  function pct(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(h<=0) return 1;
+    return Math.max(0,Math.min(1,window.scrollY/h));
+  }
+
+  if(!isIndex){
+    try{ history.scrollRestoration='manual'; }catch(e){}
+    var rec=store[path];
+    var ticking=false;
+    function snap(){ store[path]={p:pct(),t:Date.now()}; save(); }
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){ snap(); ticking=false; });
+    },{passive:true});
+    window.addEventListener('pagehide',snap);
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) snap(); });
+
+    function showToast(percent){
+      if(document.querySelector('.rb-toast')) return;
+      var d=document.createElement('div');
+      d.className='rb-toast';
+      d.innerHTML='<span>已恢复上次读到 '+percent+'%</span><a href="#" id="rb-top">从头开始</a>';
+      document.body.appendChild(d);
+      var a=document.getElementById('rb-top');
+      if(a) a.addEventListener('click',function(e){
+        e.preventDefault();
+        window.__rbReset=true; window.scrollTo(0,0);
+        if(store[path]){ store[path].p=0; save(); }
+        d.remove();
+      });
+      setTimeout(function(){ if(d.parentNode) d.remove(); },9000);
+    }
+    function restore(){
+      if(window.__rbReset) return;
+      if(!rec || typeof rec.p!=='number' || rec.p<=0.02 || rec.p>=0.995) return;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      if(h<=0) return;
+      window.scrollTo(0,Math.round(rec.p*h));
+      showToast(Math.round(rec.p*100));
+    }
+    var tries=0;
+    function attempt(){ restore(); if(++tries<6) setTimeout(attempt,140); }
+    if(document.readyState==='complete') attempt(); else window.addEventListener('load',attempt);
+    setTimeout(attempt,50);
+  } else {
+    var newest=null;
+    var base=path.replace(/\/$/,'');
+    cards.forEach(function(card){
+      var href=card.getAttribute('href')||'';
+      if(!/\d{4}\.html$/.test(href)) return;
+      var k=base+'/'+href;
+      var r=store[k];
+      if(!r || typeof r.p!=='number' || r.p<=0.005) return;
+      var p=Math.round(r.p*100);
+      var badge=document.createElement('span');
+      badge.className='rb-badge'+(p>=98?' done':'');
+      badge.textContent=p>=98?'已读完':'读到 '+p+'%';
+      var st=card.querySelector('.st');
+      if(st) st.appendChild(badge); else card.appendChild(badge);
+      if(!newest || (r.t||0)>newest.t) newest={k:k,t:r.t||0,p:p};
+    });
+    if(newest){
+      var bar=document.createElement('div');
+      bar.className='rb-resume';
+      var name=newest.k.split('/').pop().replace('.html','');
+      bar.innerHTML='<span>上次读到 <b>'+name+'</b> · '+newest.p+'%</span><a href="'+newest.k.split('/').pop()+'">继续阅读 →</a>';
+      document.body.insertBefore(bar,document.body.firstChild);
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var KEY='brk-letter-lang';
+  var mode=localStorage.getItem(KEY)||'both';
+  function apply(){
+    document.body.classList.remove('lang-en','lang-zh');
+    if(mode==='en'||mode==='zh') document.body.classList.add('lang-'+mode);
+    document.querySelectorAll('.langbar button').forEach(function(b){
+      b.classList.toggle('on',b.dataset.lang===mode);
+    });
+  }
+  document.querySelectorAll('.langbar button').forEach(function(b){
+    b.addEventListener('click',function(){mode=b.dataset.lang;localStorage.setItem(KEY,mode);apply();});
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

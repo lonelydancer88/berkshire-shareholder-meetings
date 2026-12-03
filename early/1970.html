@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>1970 · Berkshire Hathaway Letter to Shareholders</title>
+<style>
+:root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+     line-height:1.65}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:16px 20px}
+.top .wrap{max-width:860px;margin:0 auto;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.top a{color:var(--accent2);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top .sp{flex:1}
+.letter{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+.letter h1{font-size:26px;margin:0 0 4px;letter-spacing:.2px}
+.letter .sub{color:var(--muted);font-size:14px;margin:0 0 6px}
+.letter .src{color:var(--muted);font-size:12px;margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.letter .src a{color:var(--accent2);text-decoration:none}
+.body{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.78;color:#1c1f24}
+.body p{margin:0 0 1.05em;text-align:justify;hyphens:auto}
+.body h2,.body h3{font-family:Georgia,"Times New Roman",serif;text-align:center;font-weight:700;
+                  margin:1.8em 0 .9em;font-size:19px}
+.body h3{font-size:16px}
+.body .rule{text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.6em 0;font-family:Georgia,serif}
+.body pre{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:12.5px;
+          line-height:1.45;white-space:pre;overflow-x:auto;background:#f3f1ec;border:1px solid var(--line);
+          border-radius:8px;padding:14px 16px;margin:1.2em 0}
+.body table{border-collapse:collapse;margin:1.4em auto;font-family:Georgia,serif;font-size:13.5px;max-width:100%}
+.body td,.body th{border:1px solid #cfcbc2;padding:4px 8px;vertical-align:top;text-align:left}
+.body th{background:#f0eee8;font-weight:700}
+.body .ctr{text-align:center;font-family:Georgia,serif;font-weight:700;font-size:18px;margin:1.6em 0 .8em}
+.body strong{font-weight:700}
+.body em{font-style:italic}
+.bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
+.bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
+
+/* brk-bilingual-v1 */
+.body .bi{margin:0 0 1.15em}
+.body .bi .en{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.7;
+              margin:0 0 .35em;text-align:justify;hyphens:auto}
+.body .bi .zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+              font-size:15px;line-height:1.8;color:#374151;margin:0;text-align:justify}
+.body .bi-head{margin:1.8em 0 .9em;text-align:center}
+.body .bi-head .en,.body .bi-head .zh{display:block}
+.body .bi-head .zh{font-family:-apple-system,"PingFang SC",sans-serif;font-size:15px;color:var(--muted);margin-top:2px}
+.body pre.bi-table{white-space:pre;overflow-x:auto;font-size:11px}
+body.lang-en .body .zh,body.lang-en .body .bi-head .zh{display:none}
+body.lang-zh .body .en,body.lang-zh .body .bi-head .en{display:none}
+body.lang-zh .body{font-size:16px}
+.langbar{max-width:860px;margin:0 auto;padding:10px 20px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.langbar span{color:var(--muted);margin-right:4px}
+.langbar button{font:inherit;padding:5px 12px;border:1px solid var(--line);background:#fff;color:var(--ink);
+                border-radius:14px;cursor:pointer}
+.langbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:640px){
+  .langbar{padding:10px 14px 0}
+  .body .bi .en{font-size:15.5px}
+  .body .bi .zh{font-size:15px}
+  .body pre.bi-table{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10.5px}
+}
+/* brk-table-v1 */
+.body .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
+.body table.bi-table{border-collapse:collapse;margin:0 auto;max-width:100%;
+  font-family:Georgia,"Times New Roman",serif;font-size:13px}
+.body table.bi-table th,.body table.bi-table td{border:1px solid #cfcbc2;
+  padding:5px 9px;vertical-align:top;white-space:nowrap}
+.body table.bi-table th{background:#f0eee8;font-weight:700;white-space:normal}
+.body table.bi-table .t-en{display:block}
+.body table.bi-table .t-zh{display:block;font-weight:400;margin-top:1px;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:.88em;color:var(--muted)}
+body.lang-en .body table.bi-table .t-zh,
+body.lang-zh .body table.bi-table .t-en{display:none}
+@media(max-width:640px){
+  .body table.bi-table{font-size:11.5px}
+  .body table.bi-table th,.body table.bi-table td{padding:4px 6px}
+  .body table.bi-table .t-zh{font-size:11px}
+}
+.body .sig{text-align:right}.body .sig .en,.body .sig .zh{text-align:right}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="1969.html">← 1969</a><a href="1971.html">1971 →</a><a href="../letters/index.html">1977–2024 →</a><a href="https://berkshireletters.com/1970/letter" rel="noopener" target="_blank">英文来源 ↗</a><span class="sp"></span></div></div>
+<div class="langbar"><span>语言</span><button data-lang="both" type="button">中英对照</button><button data-lang="en" type="button">英文</button><button data-lang="zh" type="button">中文</button></div>
+<main class="letter">
+<h1>1970 · Berkshire Hathaway Letter to Shareholders</h1>
+<p class="sub">伯克希尔·哈撒韦致股东信 · 1970 · 沃伦·E·巴菲特署名</p>
+<p class="src">March 15, 1971 · 英文原文：<a href="https://berkshireletters.com/1970/letter" rel="noopener" target="_blank">The Berkshire Archive</a> · 中文译文：<a href="https://an-cheon.github.io/posts/buffett-berkshire-1970/" rel="noopener" target="_blank">An Cheon 译本</a> · 沃伦·巴菲特执笔</p>
+</main>
+<div class="body" style="max-width:860px;margin:0 auto;padding:0 20px 60px">
+<div class="bi-head"><div class="en">To the Stockholders of Berkshire Hathaway Inc.:</div><div class="zh">伯克希尔·哈撒韦公司 (Berkshire Hathaway Inc.)</div></div>
+<div class="bi"><div class="en"></div><div class="zh">致伯克希尔·哈撒韦公司全体股东：</div></div>
+<div class="bi"><div class="en">The past year witnessed dramatically diverse earnings results among our various operating units. The Illinois National Bank &amp; Trust reported record earnings and continued to rank right at the top, nationally, among banks in terms of earnings as a percentage of average resources. Our insurance operations had some deterioration in underwriting results, but increased investment income produced a continued excellent return. The textile business became progressively more difficult throughout the year and the final break-even result is understandable, considering the industry environment.</div><div class="zh">过去一年，我们各营运单位的盈利结果差异之大，令人瞩目。伊利诺伊州国民银行信托公司（Illinois National Bank &amp; Trust）创下历史最高收益，以经营收益占平均资产的百分比衡量，在全美银行中继续名列前茅。我们的保险业务承保成绩有所退步，但投资收益的增加令整体回报依然相当可观。纺织业务则在全年中持续走下坡路——考虑到行业整体环境，最终能维持损益平衡，已属情有可原。</div></div>
+<div class="bi"><div class="en">The combination of these factors produced a return of approximately 10% on average shareholder’s investment. While this figure is only about average for American industry, it is considerably in excess of what would have been achieved had resources continued to be devoted exclusively to the textile business, as was the pattern until five years ago.</div><div class="zh">综合上述各因素，股东平均资本回报率约为 10%。这个数字大约只与美国工业企业的平均水平持平，但比起五年前我们把全部资源押注在纺织业上时所能取得的回报，仍要高出许多。</div></div>
+<div class="bi-head"><div class="en">Textile Operations</div><div class="zh">纺织业务</div></div>
+<div class="bi"><div class="en">Sales in both menswear linings and home fabrics declined significantly during the year. Thus we were continuously forced to modify production plans to prevent inventories from mounting. Such production curtailments were costly to the Company and disruptive to the lives of our employees.</div><div class="zh">年内，男装衬里及家居布料的销售均大幅下滑。为此，我们不得不一再调整生产计划，以防库存积压。减产措施让公司付出了沉重代价，也给员工的生活带来了不小的冲击。</div></div>
+<div class="bi"><div class="en">Prices continue at poor levels and demand has not strengthened. Inventory levels, while reduced from a year ago through great effort, continue high in relation to current sales levels. We continue to work at making the changes required in manufacturing and marketing areas that will result in profitable operations with more stable employment.</div><div class="zh">价格持续低迷，需求并未回暖。虽经一番努力，库存较一年前有所下降，但相对于当前的销售水平而言，仍属偏高。我们仍在积极推动制造和营销层面的必要变革，力求实现盈利经营，并为员工提供更稳定的工作。</div></div>
+<div class="bi"><div class="en">Led by Ken Chace, the effort, attitude and enterprise manifested by management and labor in this operation have been every bit the equal of their counterparts in our much more profitable businesses. But in the past year they have been swimming against a strong tide and, at this writing, that situation still prevails.</div><div class="zh">在肯尼思·蔡斯（Ken Chace）的带领下，这项业务的管理层和工人所展现出的努力、态度与进取精神，丝毫不亚于我们那些盈利丰厚的业务。然而过去这一年，他们始终在逆流中挣扎——写这封信的时候，这种局面依然没有改变。</div></div>
+<div class="bi-head"><div class="en">Insurance Operations</div><div class="zh">保险业务</div></div>
+<div class="bi"><div class="en">We enjoyed an outstanding year for growth in our insurance business, accompanied by a somewhat poorer underwriting picture. Our traditional operation experienced a surge in volume as conventional auto insurance markets became more restricted. This is in line with our history as a non-conventional carrier which receives volume gains on a “wave” basis when standard markets are experiencing capacity or underwriting problems. Although our combined loss and expense ratio on the traditional business rose to approximately 100% during the year, our management, led by Jack Ringwalt and Phil Liesche, has the ability and determination to return it to an underwriting profit.</div><div class="zh">我们的保险业务在这一年实现了出色的增长，尽管承保表现有所不及。随着传统汽车保险市场受到越来越多的限制，我们的传统业务量急剧攀升。这与我们一贯的历史规律相符——作为一家非常规的承保商，每当标准市场出现产能紧张或承保亏损时，我们便会以“浪涌”的方式获得业务量的增长。尽管年内传统业务的综合赔付及费用比率（combined ratio）上升至约 100%，但我们以杰克·林沃特（Jack Ringwalt）和菲尔·利舍（Phil Liesche）为首的管理层，既有能力、也有决心让它重回承保盈利。</div></div>
+<div class="bi"><div class="en">Our new reinsurance division, managed by George Young, made substantial progress during the year. While an evaluation of this division’s underwriting will take some years, initial signs are encouraging. We are producing significant volume in diverse areas of reinsurance and developing a more complete staff in order to handle a much larger volume of business in the future.</div><div class="zh">由乔治·扬（George Young）主管的新设再保险部门，在本年度取得了重大进展。要全面评估该部门的承保成绩还需几年时间，但初步迹象令人振奋。我们正在再保险的多个领域建立可观的业务量，同时扩充团队，为将来承接更大规模的业务做好准备。</div></div>
+<div class="bi"><div class="en">The surety business, referred to in last year’s report, operated at a significant underwriting loss during 1970. The contractor’s bond field was a disappointment and we are restricting our writing to the miscellaneous bond area. This will mean much less volume but, hopefully, underwriting profits.</div><div class="zh">去年年报中提到的担保业务，在 1970 年出现了相当大的承保亏损。承包商保证金业务令人失望，我们已将承保范围收缩至杂项保证金领域。这意味着业务量会大幅减少，但我们希望届时能带来承保利润。</div></div>
+<div class="bi"><div class="en">Our “home-state” operations—Cornhusker Casualty Company, formed in early 1970 as a 100% owned subsidiary of National Indemnity, writing standard business through Nebraska agents only—is off to a strong start. The combination of big-company capability and small-company accessibility is providing to be a strong marketing tool with first class agents. John Ringwalt deserves credit for translating the concept into reality. Our present plans envision extension of the home-state approach and we plan to have another company in operation later this year.</div><div class="zh">我们的“本州”业务——内布拉斯加意外险公司（Cornhusker Casualty Company）——势头良好。该公司于 1970 年初成立，是国民保险公司（National Indemnity）的全资子公司，仅通过内布拉斯加州的代理商承接标准业务。大公司的实力与小公司的亲和力相结合，对一流代理商而言正是强大的营销利器。约翰·林沃特（John Ringwalt）将这一构想变成了现实，功不可没。我们目前计划进一步推广“本州”模式，预计今年晚些时候再开设一家此类公司。</div></div>
+<div class="bi-head"><div class="en">Banking Operations</div><div class="zh">银行业务</div></div>
+<div class="bi"><div class="en">Eugene Abegg had the problem in 1970 of topping a banner year in 1969—and in the face of an unchanged level of deposits, managed to do it. While maintaining a position of above average liquidity, net operating earnings before security gains came to well over 2% of average deposits. This record reflects an exceptionally well-managed banking business.</div><div class="zh">1969 年本已是银行业务的丰收年，而尤金·阿贝格（Eugene Abegg）在 1970 年面临的难题，就是要在存款规模毫无变化的情况下超越这个高基数——他做到了。在维持高于平均水平的流动性之余，不含证券增值收益的净经营收益，与平均存款额之比超过了 2%。这一成绩充分说明，这是一家经营得格外出色的银行。</div></div>
+<div class="bi"><div class="en">Bob Kline became President of the Illinois National Bank in January, 1971, with Mr. Abegg continuing as Chairman and Chief Executive Officer. Illinois is a unit banking state, and deposit growth is hard to come by. In the year he has been with the bank, Mr. Kline has demonstrated effort and initiative in generating new deposits. Such deposit growth, in line with national trends, will largely be in the consumer savings area with attendant high costs. With generally lower interest rates prevailing on loans throughout the country, it will be a challenge to management to maintain earnings while utilizing a higher cost deposit mix.</div><div class="zh">鲍勃·克莱恩（Bob Kline）于 1971 年 1 月出任伊利诺伊州国民银行行长，阿贝格先生则继续担任董事长兼首席执行官。伊利诺伊州实行单一银行制度（unit banking，即不允许银行设立多家分支机构），存款增长着实不易。在加入银行的这一年里，克莱恩在拓展新存款方面展现出了充分的努力与主动。与全国趋势一致，此类存款增长将主要来自消费储蓄领域，随之而来的是较高的资金成本。加之当前全国贷款利率普遍走低，如何在使用高成本存款的同时维持盈利，对管理层而言将是一大考验。</div></div>
+<div class="bi"><div class="en">In the closing days of 1970, new bank holding company legislation was passed which affects Berkshire Hathaway because of its controlling ownership of The Illinois National Bank. In effect, we have about ten years to dispose of stock in the bank (which could involve a spin-off of bank stock to our shareholders) and it will probably be some time before we decide on a course of action. In the meantime, certain activities of all entities in the Berkshire Hathaway group—including acquisitions—are subject to the provisions of the Act and Regulations of the Federal Reserve Board.</div><div class="zh">1970 年底，美国通过了新的银行控股公司立法，这对伯克希尔·哈撒韦（Berkshire Hathaway）产生了直接影响——因为我们持有伊利诺伊州国民银行的控股权益。根据该法规，我们大约有十年时间来处置该银行的股份（这可能涉及将银行股份分拆派发给股东），具体的行动方案还需一段时间才能确定。与此同时，伯克希尔集团旗下所有实体的若干活动——包括并购——均须受该法案及联邦储备委员会相关法规的约束。</div></div>
+<div class="bi-head"><div class="en">Warren E. Buffett Chairman of the Board</div><div class="zh">沃伦·E·巴菲特 (Warren E. Buffett)<br>董事长</div></div>
+</div>
+<div class="bottom"><a href="index.html">← 返回早期信目录</a> · <a href="../index.html">回到主站</a></div>
+<script>
+(function(){
+  var KEY='brk-read-v1';
+  var store={};
+  try{ store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+  function norm(){ return location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,''); }
+  var path=norm();
+  var cards=document.querySelectorAll('.grid .card');
+  var isIndex=cards.length>0;
+  function pct(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(h<=0) return 1;
+    return Math.max(0,Math.min(1,window.scrollY/h));
+  }
+
+  if(!isIndex){
+    try{ history.scrollRestoration='manual'; }catch(e){}
+    var rec=store[path];
+    var ticking=false;
+    function snap(){ store[path]={p:pct(),t:Date.now()}; save(); }
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){ snap(); ticking=false; });
+    },{passive:true});
+    window.addEventListener('pagehide',snap);
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) snap(); });
+
+    function showToast(percent){
+      if(document.querySelector('.rb-toast')) return;
+      var d=document.createElement('div');
+      d.className='rb-toast';
+      d.innerHTML='<span>已恢复上次读到 '+percent+'%</span><a href="#" id="rb-top">从头开始</a>';
+      document.body.appendChild(d);
+      var a=document.getElementById('rb-top');
+      if(a) a.addEventListener('click',function(e){
+        e.preventDefault();
+        window.__rbReset=true; window.scrollTo(0,0);
+        if(store[path]){ store[path].p=0; save(); }
+        d.remove();
+      });
+      setTimeout(function(){ if(d.parentNode) d.remove(); },9000);
+    }
+    function restore(){
+      if(window.__rbReset) return;
+      if(!rec || typeof rec.p!=='number' || rec.p<=0.02 || rec.p>=0.995) return;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      if(h<=0) return;
+      window.scrollTo(0,Math.round(rec.p*h));
+      showToast(Math.round(rec.p*100));
+    }
+    var tries=0;
+    function attempt(){ restore(); if(++tries<6) setTimeout(attempt,140); }
+    if(document.readyState==='complete') attempt(); else window.addEventListener('load',attempt);
+    setTimeout(attempt,50);
+  } else {
+    var newest=null;
+    var base=path.replace(/\/$/,'');
+    cards.forEach(function(card){
+      var href=card.getAttribute('href')||'';
+      if(!/\d{4}\.html$/.test(href)) return;
+      var k=base+'/'+href;
+      var r=store[k];
+      if(!r || typeof r.p!=='number' || r.p<=0.005) return;
+      var p=Math.round(r.p*100);
+      var badge=document.createElement('span');
+      badge.className='rb-badge'+(p>=98?' done':'');
+      badge.textContent=p>=98?'已读完':'读到 '+p+'%';
+      var st=card.querySelector('.st');
+      if(st) st.appendChild(badge); else card.appendChild(badge);
+      if(!newest || (r.t||0)>newest.t) newest={k:k,t:r.t||0,p:p};
+    });
+    if(newest){
+      var bar=document.createElement('div');
+      bar.className='rb-resume';
+      var name=newest.k.split('/').pop().replace('.html','');
+      bar.innerHTML='<span>上次读到 <b>'+name+'</b> · '+newest.p+'%</span><a href="'+newest.k.split('/').pop()+'">继续阅读 →</a>';
+      document.body.insertBefore(bar,document.body.firstChild);
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var KEY='brk-letter-lang';
+  var mode=localStorage.getItem(KEY)||'both';
+  function apply(){
+    document.body.classList.remove('lang-en','lang-zh');
+    if(mode==='en'||mode==='zh') document.body.classList.add('lang-'+mode);
+    document.querySelectorAll('.langbar button').forEach(function(b){
+      b.classList.toggle('on',b.dataset.lang===mode);
+    });
+  }
+  document.querySelectorAll('.langbar button').forEach(function(b){
+    b.addEventListener('click',function(){mode=b.dataset.lang;localStorage.setItem(KEY,mode);apply();});
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

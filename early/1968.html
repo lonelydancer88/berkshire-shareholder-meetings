@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>1968 · Berkshire Hathaway Letter to Shareholders</title>
+<style>
+:root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+     line-height:1.65}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:16px 20px}
+.top .wrap{max-width:860px;margin:0 auto;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.top a{color:var(--accent2);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top .sp{flex:1}
+.letter{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+.letter h1{font-size:26px;margin:0 0 4px;letter-spacing:.2px}
+.letter .sub{color:var(--muted);font-size:14px;margin:0 0 6px}
+.letter .src{color:var(--muted);font-size:12px;margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.letter .src a{color:var(--accent2);text-decoration:none}
+.body{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.78;color:#1c1f24}
+.body p{margin:0 0 1.05em;text-align:justify;hyphens:auto}
+.body h2,.body h3{font-family:Georgia,"Times New Roman",serif;text-align:center;font-weight:700;
+                  margin:1.8em 0 .9em;font-size:19px}
+.body h3{font-size:16px}
+.body .rule{text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.6em 0;font-family:Georgia,serif}
+.body pre{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:12.5px;
+          line-height:1.45;white-space:pre;overflow-x:auto;background:#f3f1ec;border:1px solid var(--line);
+          border-radius:8px;padding:14px 16px;margin:1.2em 0}
+.body table{border-collapse:collapse;margin:1.4em auto;font-family:Georgia,serif;font-size:13.5px;max-width:100%}
+.body td,.body th{border:1px solid #cfcbc2;padding:4px 8px;vertical-align:top;text-align:left}
+.body th{background:#f0eee8;font-weight:700}
+.body .ctr{text-align:center;font-family:Georgia,serif;font-weight:700;font-size:18px;margin:1.6em 0 .8em}
+.body strong{font-weight:700}
+.body em{font-style:italic}
+.bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
+.bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
+
+/* brk-bilingual-v1 */
+.body .bi{margin:0 0 1.15em}
+.body .bi .en{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.7;
+              margin:0 0 .35em;text-align:justify;hyphens:auto}
+.body .bi .zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+              font-size:15px;line-height:1.8;color:#374151;margin:0;text-align:justify}
+.body .bi-head{margin:1.8em 0 .9em;text-align:center}
+.body .bi-head .en,.body .bi-head .zh{display:block}
+.body .bi-head .zh{font-family:-apple-system,"PingFang SC",sans-serif;font-size:15px;color:var(--muted);margin-top:2px}
+.body pre.bi-table{white-space:pre;overflow-x:auto;font-size:11px}
+body.lang-en .body .zh,body.lang-en .body .bi-head .zh{display:none}
+body.lang-zh .body .en,body.lang-zh .body .bi-head .en{display:none}
+body.lang-zh .body{font-size:16px}
+.langbar{max-width:860px;margin:0 auto;padding:10px 20px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.langbar span{color:var(--muted);margin-right:4px}
+.langbar button{font:inherit;padding:5px 12px;border:1px solid var(--line);background:#fff;color:var(--ink);
+                border-radius:14px;cursor:pointer}
+.langbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:640px){
+  .langbar{padding:10px 14px 0}
+  .body .bi .en{font-size:15.5px}
+  .body .bi .zh{font-size:15px}
+  .body pre.bi-table{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10.5px}
+}
+/* brk-table-v1 */
+.body .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
+.body table.bi-table{border-collapse:collapse;margin:0 auto;max-width:100%;
+  font-family:Georgia,"Times New Roman",serif;font-size:13px}
+.body table.bi-table th,.body table.bi-table td{border:1px solid #cfcbc2;
+  padding:5px 9px;vertical-align:top;white-space:nowrap}
+.body table.bi-table th{background:#f0eee8;font-weight:700;white-space:normal}
+.body table.bi-table .t-en{display:block}
+.body table.bi-table .t-zh{display:block;font-weight:400;margin-top:1px;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:.88em;color:var(--muted)}
+body.lang-en .body table.bi-table .t-zh,
+body.lang-zh .body table.bi-table .t-en{display:none}
+@media(max-width:640px){
+  .body table.bi-table{font-size:11.5px}
+  .body table.bi-table th,.body table.bi-table td{padding:4px 6px}
+  .body table.bi-table .t-zh{font-size:11px}
+}
+.body .sig{text-align:right}.body .sig .en,.body .sig .zh{text-align:right}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="1967.html">← 1967</a><a href="1969.html">1969 →</a><a href="../letters/index.html">1977–2024 →</a><a href="https://berkshireletters.com/1968/letter" rel="noopener" target="_blank">英文来源 ↗</a><span class="sp"></span></div></div>
+<div class="langbar"><span>语言</span><button data-lang="both" type="button">中英对照</button><button data-lang="en" type="button">英文</button><button data-lang="zh" type="button">中文</button></div>
+<main class="letter">
+<h1>1968 · Berkshire Hathaway Letter to Shareholders</h1>
+<p class="sub">伯克希尔·哈撒韦致股东信 · 1968 · 查尔斯·A·蔡斯与肯尼思·V·蔡斯署名（沃伦·巴菲特执笔）</p>
+<p class="src">March 12, 1969 · 英文原文：<a href="https://berkshireletters.com/1968/letter" rel="noopener" target="_blank">The Berkshire Archive</a> · 中文译文：<a href="https://an-cheon.github.io/posts/buffett-berkshire-1968/" rel="noopener" target="_blank">An Cheon 译本</a> · （沃伦·巴菲特执笔）</p>
+</main>
+<div class="body" style="max-width:860px;margin:0 auto;padding:0 20px 60px">
+<div class="bi-head"><div class="en">To the Stockholders of Berkshire Hathaway Inc.:</div><div class="zh">致伯克希尔·哈撒韦公司全体股东：</div></div>
+<div class="bi"><div class="en">Earnings in both textile and insurance operations improved somewhat during 1968. Total operating earnings in relation to stockholders investment still are not satisfactory, but we are expending every effort to bring them to the proper level.</div><div class="zh">1968年，纺织业务和保险业务的盈利状况均有所改善。就股东权益而言，整体经营收益率仍不尽如人意，但我们正竭尽全力将其提升至应有水平。</div></div>
+<div class="bi-head"><div class="en">Textile Operations</div><div class="zh">纺织业务</div></div>
+<div class="bi"><div class="en">Sales volume increased about 14% with good gains in both Home Fabrics and Menswear Linings. Over the years, these have been our most consistently profitable areas and their improvement in 1968 reflects strong efforts by Richard Bowen in Home Fabrics and Ralph Rigby in Menswear Linings. The Home Fabrics Division in 1969 will utilize new 150 inch Saurer looms, offering opportunities for expanding our style line. We hold options on additional looms, enabling expansion if profitable projections materialize.</div><div class="zh">家居纺织品业务和男装衬里业务表现良好，营业额增长约14%。多年来，这两个业务板块一直是我们盈利最为稳健的领域——1968年的进步，离不开理查德·博文 (Richard Bowen) 在家居纺织品业务和拉尔夫·里格比 (Ralph Rigby) 在男装衬里业务的辛勤耕耘。1969年，家居纺织品业务将引进全新的150英寸苏拉织机，为丰富我们的产品样式打开空间。我们还持有追加购机的期权，一旦盈利预期得以实现，即可相应扩产。</div></div>
+<div class="bi"><div class="en">Our Box Loom Division continued to present severe operating problems, as it has over many years. Our history in this area shows occasional periods of strong prices, regularly followed by heavy imports of goods, severe price cutting and curtailed operations. As a result of a careful survey of the future market for Box Loom greige goods and the investment required to service this market, it was decided to phase out our operation of such greige goods during 1969. After the transitional operating period has been completed and some loss has been sustained on the sale of fixed assets, we expect an improved over-all textile operating situation.</div><div class="zh">我们的梭箱织机部门多年来始终面临严峻的经营困境。这一领域的历史轨迹几乎一成不变：偶尔迎来一段价格强劲的好时光，随后便是大量进口商品涌入、恶性价格战和大幅压缩产能。经过对梭箱织机坯布产品未来市场的审慎评估，以及对维系这一业务所需投入的综合考量，我们决定在1969年逐步退出该坯布业务。过渡期结束后，固定资产出售将带来一定亏损，但我们预计纺织业务的整体经营状况会随之改观。</div></div>
+<div class="bi-head"><div class="en">Insurance Operations</div><div class="zh">保险业务</div></div>
+<div class="bi"><div class="en">National Indemnity Company and National Fire &amp; Marine Insurance Company continue their splendid operating performance under Jack Ringwalt. Premium volume increased only slightly in 1968, but more importantly, a good underwriting profit was again produced during a period when the property insurance industry operated at an underwriting loss. Investment income increased substantially in 1968, reflecting both a greater base of assets and higher yields on fixed income securities. Some capital gains again developed from our investments in common stocks.</div><div class="zh">国民保险公司 (National Indemnity Company) 和国民火灾与海事保险公司 (National Fire &amp; Marine Insurance Company) 在杰克·林沃特 (Jack Ringwalt) 的领导下，继续保持出色的经营业绩。1968年保费收入仅小幅增长，但更值得关注的是：在整个财产保险行业普遍出现承保亏损的背景下，我们依然实现了良好的承保利润。投资收益在1968年大幅增加，既得益于资产规模的扩大，也受益于固定收益证券收益率的提升。此外，我们在普通股上的投资再度兑现了部分资本利得。</div></div>
+<div class="bi"><div class="en">The insurance companies continue to seek new areas for expansion, both at the direct level and possible in the reinsurance field. The emphasis continues, however, to be on underwriting at a profit rather than volume simply for the sake of size. Due to our policy of retaining all earnings in the insurance subsidiaries, we have substantially augmented their capital funds, increasing our ability to retain greater segments of our originated premium volume.</div><div class="zh">保险公司将继续寻求新的扩张机会，无论是在直接险业务还是再保险领域均如此。但有一点必须始终坚守：承保要有利可图，绝不为了追求规模而牺牲利润率。由于我们坚持将保险子公司的全部收益留存于内部，公司的资本金得到大幅充实，承保能力也随之增强，使我们能够保留更大比例的自主承保份额。</div></div>
+<div class="bi-head"><div class="en">Marketable Securities and Acquisitions</div><div class="zh">有价证券投资与收购</div></div>
+<div class="bi"><div class="en">During 1968, we sold a portion of our marketable securities portfolio at a profit of approximately $1.5 million after tax. At the end of 1968, we had unrealized market appreciation of $6,400,000 in the balance of the portfolio. Such securities were held in marketable common stocks as a temporary investment, pending the utilization of the funds in acquisition or expansion of operating businesses consistent with our program for the development of greater and more diversified earning power.</div><div class="zh">1968年，我们出售了投资组合中的部分有价证券，税后获利约150万美元。至1968年底，投资组合中剩余持仓的未实现资本利得达640万美元。这些普通股有价证券作为临时性投资持有，随时可以为收购或扩大经营业务调配资金——这与我们构建更强劲、更多元化盈利能力的整体规划一脉相承。</div></div>
+<div class="bi"><div class="en">Immediately after year end, we purchased all of the stock of Sun Newspapers, Inc. and Blacker Printing Company, Inc., which represents an initial entry into the publishing business. This purchase involved only a small portion of our funds available for acquisition. Sun Newspapers, Inc. publishes five weekly newspapers in the Omaha, Nebraska area, with paid circulation of about 50,000. A related printing business is conducted by Blacker Printing Company, Inc. This purchase, while small, has potential for future expansion. The operations will continue under the able management of Stanford Lipsey.</div><div class="zh">年底之后，我们购入了太阳报业公司 (Sun Newspapers, Inc.) 和布莱克印务公司 (Blacker Printing Company, Inc.) 的全部股权，由此正式踏入出版业。此次收购仅动用了我们可用收购资金的一小部分。太阳报业在内布拉斯加州奥马哈地区发行五份周报，付费订阅规模约5万份；配套的印刷业务则由布莱克印务公司承接。这笔买卖规模虽小，但未来增长潜力不容小觑。业务将继续由斯坦福·利普西 (Stanford Lipsey) 负责经营。</div></div>
+<div class="bi-head"><div class="en">Kenneth V. Chace President</div><div class="zh">肯尼思·V·蔡斯 (Kenneth V. Chace)<br>总裁</div></div>
+</div>
+<div class="bottom"><a href="index.html">← 返回早期信目录</a> · <a href="../index.html">回到主站</a></div>
+<script>
+(function(){
+  var KEY='brk-read-v1';
+  var store={};
+  try{ store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+  function norm(){ return location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,''); }
+  var path=norm();
+  var cards=document.querySelectorAll('.grid .card');
+  var isIndex=cards.length>0;
+  function pct(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(h<=0) return 1;
+    return Math.max(0,Math.min(1,window.scrollY/h));
+  }
+
+  if(!isIndex){
+    try{ history.scrollRestoration='manual'; }catch(e){}
+    var rec=store[path];
+    var ticking=false;
+    function snap(){ store[path]={p:pct(),t:Date.now()}; save(); }
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){ snap(); ticking=false; });
+    },{passive:true});
+    window.addEventListener('pagehide',snap);
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) snap(); });
+
+    function showToast(percent){
+      if(document.querySelector('.rb-toast')) return;
+      var d=document.createElement('div');
+      d.className='rb-toast';
+      d.innerHTML='<span>已恢复上次读到 '+percent+'%</span><a href="#" id="rb-top">从头开始</a>';
+      document.body.appendChild(d);
+      var a=document.getElementById('rb-top');
+      if(a) a.addEventListener('click',function(e){
+        e.preventDefault();
+        window.__rbReset=true; window.scrollTo(0,0);
+        if(store[path]){ store[path].p=0; save(); }
+        d.remove();
+      });
+      setTimeout(function(){ if(d.parentNode) d.remove(); },9000);
+    }
+    function restore(){
+      if(window.__rbReset) return;
+      if(!rec || typeof rec.p!=='number' || rec.p<=0.02 || rec.p>=0.995) return;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      if(h<=0) return;
+      window.scrollTo(0,Math.round(rec.p*h));
+      showToast(Math.round(rec.p*100));
+    }
+    var tries=0;
+    function attempt(){ restore(); if(++tries<6) setTimeout(attempt,140); }
+    if(document.readyState==='complete') attempt(); else window.addEventListener('load',attempt);
+    setTimeout(attempt,50);
+  } else {
+    var newest=null;
+    var base=path.replace(/\/$/,'');
+    cards.forEach(function(card){
+      var href=card.getAttribute('href')||'';
+      if(!/\d{4}\.html$/.test(href)) return;
+      var k=base+'/'+href;
+      var r=store[k];
+      if(!r || typeof r.p!=='number' || r.p<=0.005) return;
+      var p=Math.round(r.p*100);
+      var badge=document.createElement('span');
+      badge.className='rb-badge'+(p>=98?' done':'');
+      badge.textContent=p>=98?'已读完':'读到 '+p+'%';
+      var st=card.querySelector('.st');
+      if(st) st.appendChild(badge); else card.appendChild(badge);
+      if(!newest || (r.t||0)>newest.t) newest={k:k,t:r.t||0,p:p};
+    });
+    if(newest){
+      var bar=document.createElement('div');
+      bar.className='rb-resume';
+      var name=newest.k.split('/').pop().replace('.html','');
+      bar.innerHTML='<span>上次读到 <b>'+name+'</b> · '+newest.p+'%</span><a href="'+newest.k.split('/').pop()+'">继续阅读 →</a>';
+      document.body.insertBefore(bar,document.body.firstChild);
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var KEY='brk-letter-lang';
+  var mode=localStorage.getItem(KEY)||'both';
+  function apply(){
+    document.body.classList.remove('lang-en','lang-zh');
+    if(mode==='en'||mode==='zh') document.body.classList.add('lang-'+mode);
+    document.querySelectorAll('.langbar button').forEach(function(b){
+      b.classList.toggle('on',b.dataset.lang===mode);
+    });
+  }
+  document.querySelectorAll('.langbar button').forEach(function(b){
+    b.addEventListener('click',function(){mode=b.dataset.lang;localStorage.setItem(KEY,mode);apply();});
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

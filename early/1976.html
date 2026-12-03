@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>1976 · Berkshire Hathaway Letter to Shareholders</title>
+<style>
+:root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+     line-height:1.65}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:16px 20px}
+.top .wrap{max-width:860px;margin:0 auto;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.top a{color:var(--accent2);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top .sp{flex:1}
+.letter{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+.letter h1{font-size:26px;margin:0 0 4px;letter-spacing:.2px}
+.letter .sub{color:var(--muted);font-size:14px;margin:0 0 6px}
+.letter .src{color:var(--muted);font-size:12px;margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.letter .src a{color:var(--accent2);text-decoration:none}
+.body{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.78;color:#1c1f24}
+.body p{margin:0 0 1.05em;text-align:justify;hyphens:auto}
+.body h2,.body h3{font-family:Georgia,"Times New Roman",serif;text-align:center;font-weight:700;
+                  margin:1.8em 0 .9em;font-size:19px}
+.body h3{font-size:16px}
+.body .rule{text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.6em 0;font-family:Georgia,serif}
+.body pre{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:12.5px;
+          line-height:1.45;white-space:pre;overflow-x:auto;background:#f3f1ec;border:1px solid var(--line);
+          border-radius:8px;padding:14px 16px;margin:1.2em 0}
+.body table{border-collapse:collapse;margin:1.4em auto;font-family:Georgia,serif;font-size:13.5px;max-width:100%}
+.body td,.body th{border:1px solid #cfcbc2;padding:4px 8px;vertical-align:top;text-align:left}
+.body th{background:#f0eee8;font-weight:700}
+.body .ctr{text-align:center;font-family:Georgia,serif;font-weight:700;font-size:18px;margin:1.6em 0 .8em}
+.body strong{font-weight:700}
+.body em{font-style:italic}
+.bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
+.bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
+
+/* brk-bilingual-v1 */
+.body .bi{margin:0 0 1.15em}
+.body .bi .en{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.7;
+              margin:0 0 .35em;text-align:justify;hyphens:auto}
+.body .bi .zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+              font-size:15px;line-height:1.8;color:#374151;margin:0;text-align:justify}
+.body .bi-head{margin:1.8em 0 .9em;text-align:center}
+.body .bi-head .en,.body .bi-head .zh{display:block}
+.body .bi-head .zh{font-family:-apple-system,"PingFang SC",sans-serif;font-size:15px;color:var(--muted);margin-top:2px}
+.body pre.bi-table{white-space:pre;overflow-x:auto;font-size:11px}
+body.lang-en .body .zh,body.lang-en .body .bi-head .zh{display:none}
+body.lang-zh .body .en,body.lang-zh .body .bi-head .en{display:none}
+body.lang-zh .body{font-size:16px}
+.langbar{max-width:860px;margin:0 auto;padding:10px 20px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.langbar span{color:var(--muted);margin-right:4px}
+.langbar button{font:inherit;padding:5px 12px;border:1px solid var(--line);background:#fff;color:var(--ink);
+                border-radius:14px;cursor:pointer}
+.langbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:640px){
+  .langbar{padding:10px 14px 0}
+  .body .bi .en{font-size:15.5px}
+  .body .bi .zh{font-size:15px}
+  .body pre.bi-table{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10.5px}
+}
+/* brk-table-v1 */
+.body .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
+.body table.bi-table{border-collapse:collapse;margin:0 auto;max-width:100%;
+  font-family:Georgia,"Times New Roman",serif;font-size:13px}
+.body table.bi-table th,.body table.bi-table td{border:1px solid #cfcbc2;
+  padding:5px 9px;vertical-align:top;white-space:nowrap}
+.body table.bi-table th{background:#f0eee8;font-weight:700;white-space:normal}
+.body table.bi-table .t-en{display:block}
+.body table.bi-table .t-zh{display:block;font-weight:400;margin-top:1px;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:.88em;color:var(--muted)}
+body.lang-en .body table.bi-table .t-zh,
+body.lang-zh .body table.bi-table .t-en{display:none}
+@media(max-width:640px){
+  .body table.bi-table{font-size:11.5px}
+  .body table.bi-table th,.body table.bi-table td{padding:4px 6px}
+  .body table.bi-table .t-zh{font-size:11px}
+}
+.body .sig{text-align:right}.body .sig .en,.body .sig .zh{text-align:right}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="1975.html">← 1975</a><a href="../letters/index.html">1977–2024 →</a><a href="https://berkshireletters.com/1976/letter" rel="noopener" target="_blank">英文来源 ↗</a><span class="sp"></span></div></div>
+<div class="langbar"><span>语言</span><button data-lang="both" type="button">中英对照</button><button data-lang="en" type="button">英文</button><button data-lang="zh" type="button">中文</button></div>
+<main class="letter">
+<h1>1976 · Berkshire Hathaway Letter to Shareholders</h1>
+<p class="sub">伯克希尔·哈撒韦致股东信 · 1976 · 沃伦·E·巴菲特署名</p>
+<p class="src">March 21, 1977 · 英文原文：<a href="https://berkshireletters.com/1976/letter" rel="noopener" target="_blank">The Berkshire Archive</a> · 中文译文：<a href="https://an-cheon.github.io/posts/buffett-berkshire-1976/" rel="noopener" target="_blank">An Cheon 译本</a> · 沃伦·巴菲特执笔</p>
+</main>
+<div class="body" style="max-width:860px;margin:0 auto;padding:0 20px 60px">
+<div class="bi-head"><div class="en">To the Stockholders of Berkshire Hathaway Inc.:</div><div class="zh">致伯克希尔·哈撒韦公司全体股东：</div></div>
+<div class="bi"><div class="en">After two dismal years, operating results in 1976 improved significantly. Last year we said the degree of progress in insurance underwriting would determine whether our gain in earnings would be “moderate” or “major.” As it turned out, earnings exceeded even the high end of our expectations. In large part, this was due to the outstanding efforts of Phil Liesche’s managerial group at National Indemnity Company.</div><div class="zh">历经两年的惨淡，1976年的经营业绩有了显著改善。去年我曾说过，保险承保业务的进展程度将决定我们收益的增长是“温和”还是“重大”。结果，实际收益甚至超出了我们最乐观的预期。这在很大程度上要归功于国民保险公司 (National Indemnity Company) 菲尔·利舍 (Phil Liesche) 管理团队的出色努力。</div></div>
+<div class="bi"><div class="en">In dollar terms, operating earnings came to $16,073,000, or $16.47 per share. While this is a record figure, we consider return on shareholders’ equity to be a much more significant yardstick of economic performance. Here our result was 17.3%, moderately above our long-term average and even further above the average of American industry, but well below our record level of 19.8% achieved in 1972.</div><div class="zh">以美元计，经营收益达到1607.3万美元，即每股16.47美元。虽然这是一个创纪录的数字，但我们认为股本回报率才是衡量经济表现更有意义的尺度。今年我们的股本回报率为17.3%，略高于我们的长期平均水平，甚至远高于美国工业的平均水平，但仍远低于我们在1972年创下的19.8%历史纪录。</div></div>
+<div class="bi"><div class="en">Our present estimate, subject to all the caveats implicit in forecasting, is that dollar operating earnings are likely to improve somewhat in 1977, but that return on equity may decline a bit from the 1976 figure.</div><div class="zh">我们目前的预测——当然预测本身难免存在不确定性——是1977年的经营收益以美元计可能会有所增加，但股本回报率可能会比1976年略有下滑。</div></div>
+<div class="bi-head"><div class="en">Textile Operations</div><div class="zh">纺织业务</div></div>
+<div class="bi"><div class="en">Our textile division was a significant disappointment during 1976. Earnings, measured either by return on sales or by return on capital employed, were inadequate. In part, this was due to industry conditions which did not measure up to expectations of a year ago. But equally important were our own shortcomings. Marketing efforts and mill capabilities were not properly matched in our new Waumbec operation. Unfavorable manufacturing cost variances were produced by improper evaluation of machinery and personnel capabilities. Ken Chace, as always, has been candid in reporting problems and has worked diligently to correct them. He is a pleasure to work with—even under difficult operating conditions.</div><div class="zh">1976年，我们的纺织部门令人大失所望。无论以销售利润率还是资本回报率来衡量，业绩都差强人意。部分原因是行业整体状况不及一年前的预期，但同样重要的是我们自身的问题。在新收购的Waumbec纺织厂，营销能力与生产产能没有实现良好匹配；对机器设备和员工能力的判断失误，也造成了不利的制造成本偏差。肯·蔡斯 (Ken Chace) 一如既往，坦诚地报告问题并锲而不舍地加以纠正。即便在艰难的经营环境下，与他共事也是一件令人愉快的事。</div></div>
+<div class="bi"><div class="en">While the first quarter outlook is for red ink, our quite tentative belief is that textile earnings in 1977 will equal, or exceed modestly, those of 1976. Despite disappointing current results, we continue to look for ways to build our textile operation and presently have one moderate-size acquisition under consideration. It should be recognized that the textile business does not offer the expectation of high returns on investment. Nevertheless, we maintain a commitment to this division—a very important source of employment in New Bedford and Manchester—and believe reasonable returns on average are possible.</div><div class="zh">虽然一季度预计还会出现亏损，但我们初步判断，1977年纺织业务的盈利将与1976年持平或略有超越。尽管近期业绩不令人满意，我们仍在继续寻找扩大纺织业务的机会，目前正在考虑一项中等规模的收购。必须承认，纺织行业本身难以提供高投资回报的预期。尽管如此，我们仍对这个部门保持承诺——它是新贝德福德 (New Bedford) 和曼彻斯特 (Manchester) 地区非常重要的就业来源——我们相信，长期来看获得合理的平均回报是可能的。</div></div>
+<div class="bi-head"><div class="en">Insurance Underwriting</div><div class="zh">保险承保业务</div></div>
+<div class="bi"><div class="en">Casualty insurers enjoyed some rebound from the disaster levels of 1975 as rate increases finally outstripped relentless cost increases. Preliminary figures indicate that the stockholder owned portion of the property and casualty industry had a combined ratio of 103.0 in 1976, compared to 108.3 in 1975. (100 represents a break-even position on underwriting—and higher figures represent underwriting losses.) We are unusually concentrated in auto lines where stock companies had an improvement from 113.5 to 107.4. Our own overall improvement was even more dramatic, from 115.4 to 98.7.</div><div class="zh">随着费率涨幅终于超过了持续上升的成本，财产意外险公司从1975年的灾难性局面中有所回弹。初步数据显示，股权持有的财产意外险行业综合比率从1975年的108.3改善至1976年的103.0。（综合比率100代表承保持平，高于100则意味着承保亏损。）我们的业务高度集中在车险领域，该领域的股权险公司综合比率从113.5降至107.4，而我们自身的整体改善幅度则更为显著，从115.4降至98.7。</div></div>
+<div class="bi"><div class="en">Our major insurance sector in insurance, the traditional auto and general liability business of National Indemnity Company, had an outstanding year, achieving profit levels significantly better than the industry generally. Credit for this performance must be given to Phil Liesche, aided particularly by Roland Miller in Underwriting and Bill Lyons in Claims.</div><div class="zh">我们在保险领域的核心业务——国民保险公司 (National Indemnity Company) 的传统车险和一般责任险业务——今年表现优异，实现的利润水平大幅优于行业平均。这一成绩首先要归功于菲尔·利舍 (Phil Liesche) 的领导，以及承保部门罗兰·米勒 (Roland Miller) 和理赔部门比尔·里昂斯 (Bill Lyons) 的鼎力相助。</div></div>
+<div class="bi"><div class="en">Volume at National Indemnity Company grew rapidly during 1976 as competitors finally reacted to the inadequacy of past rates. But, as mentioned in last year’s annual report, we are concentrated heavily in lines that are particularly susceptible to both economic and social inflation. Thus present rates, which are adequate for today, will not be adequate tomorrow. Our opinion is that before long, perhaps in 1978, the industry will fall behind on rates as temporary prosperity produces unwise competition. If this happens, we must be prepared to meet the next wave of inadequate pricing by a significant reduction in volume.</div><div class="zh">1976年，随着竞争对手终于意识到过去费率明显不足并纷纷提价，国民保险公司的承保量迅速增长。但正如去年年报中所提到的，我们的业务高度集中在特别容易受经济与社会通胀冲击的险种上。今天充足的费率，明天未必还够用。我们的判断是，也许在1978年前后，短期繁荣所催生的非理性竞争将使整个行业的费率再度落后于成本上涨。届时，我们必须做好准备，以大幅削减承保量来应对新一轮定价不足的冲击。</div></div>
+<div class="bi"><div class="en">Reinsurance underwriting has lagged the improvement in direct business. When mistakes are made in the pricing of reinsurance, the effects continue for even longer than when similar mistakes are made in direct underwriting. George Young, an outstanding manager, has worked tirelessly to achieve his goal of profitable underwriting, and has cancelled a great many contracts where appropriate rate adjustments were not obtainable. Here, as in the direct business, we have had a concentration in casualty lines which have been particularly hard hit by inflationary conditions. The near term outlook still is not good for our reinsurance business.</div><div class="zh">再保险承保业务的改善落后于直接业务。再保险定价一旦出错，其影响持续的时间往往比直接承保的类似失误更长。乔治·扬 (George Young) 是一位出色的经理人，他为实现承保盈利的目标不懈努力，对所有无法获得合理费率调整的合约果断予以取消。与直接业务一样，我们在再保险上也过度集中于受通胀冲击格外严重的意外险领域。近期前景对我们的再保险业务而言依然不容乐观。</div></div>
+<div class="bi"><div class="en">Our “home state” operation continues to make substantial progress under the management of John Ringwalt. The combined ratio improved from 108.4 in 1975 to 102.7 in 1976. There still are some excess costs reflected in the combined ratio which result from the small size of several operations. Cornhusker Casualty Company, oldest and largest of the home state companies, was the winner of the Chairman’s Cup in 1976 for achievement of the lowest loss ratio among the home state companies. Cornhusker also achieved the lowest combined ratio in its history at 94.4, marking the fifth time in its six full years of existence that a ratio below 100 has been recorded. Premium growth was 78% at the home state companies in 1976, as market position improved significantly. We presently plan a new home state operation later this year.</div><div class="zh">在约翰·林沃特 (John Ringwalt) 的管理下，我们的“本土州”业务 (home state operation) 继续取得实质性进展，综合比率从1975年的108.4降至1976年的102.7。由于部分公司规模尚小，综合比率中仍反映出一些超额成本。内布拉斯加居民意外险公司 (Cornhusker Casualty Company) 是本土州各公司中历史最悠久、规模最大的一家，在1976年以最低赔付率荣获董事长杯。它同时创下94.4%的历史最低综合比率——这是它成立六年来第五次将综合比率控制在100%以下。1976年，随着市场地位的显著提升，本土州各公司的保费收入增长率达到78%。我们目前计划在今年晚些时候再成立一家新的本土州保险公司。</div></div>
+<div class="bi"><div class="en">Our Home and Automobile Insurance Company subsidiary, writing primarily automobile business in the Cook County area of Illinois, experienced a strong recovery in 1976. This is directly attributable to John Seward who, in his first full year, has revamped significantly both rating methods and marketing. The auto business has been shifted to a six month direct bill policy, which permits a faster reaction time to underwriting trends. Our general liability business at Home and Automobile has been expanded significantly with good results. While it remains to be proven that we can achieve sustained underwriting profitability at Home and Auto, we are delighted with the progress John Seward has achieved.</div><div class="zh">我们的附属公司家庭和汽车保险公司 (Home and Automobile Insurance Company) 主要在伊利诺伊州库克县地区经营车险业务，1976年经历了强劲复苏。这直接要归功于约翰·苏厄德 (John Seward)——上任第一年，他就对承保评级方法和市场营销进行了大刀阔斧的改革。车险业务已调整为六个月期的直接账单模式，使我们能够对承保趋势做出更快的反应。家庭和汽车保险公司的一般责任险业务也大幅扩张，成效良好。虽然该公司能否实现持续的承保盈利还有待验证，但约翰·苏厄德所取得的进展令我们深感欣慰。</div></div>
+<div class="bi"><div class="en">Overall, we expect a good year in insurance in 1977. Volume is high and present rate levels should allow profitable underwriting. Longer term, however, there are significant negatives in the insurance picture. Auto lines, in particular, seem highly vulnerable to pricing and regulatory problems produced by political and social factors beyond the control of individual companies.</div><div class="zh">总体而言，我们预计1977年将是保险业的好年份。目前承保量充裕，现行费率水平应能实现承保盈利。然而从长远来看，保险行业存在一些不容忽视的隐患。车险尤其脆弱，极易受到政治与社会因素所引发的定价和监管问题的冲击，而这些因素往往是单个公司无法掌控的。</div></div>
+<div class="bi-head"><div class="en">Insurance Investments</div><div class="zh">保险投资业务</div></div>
+<div class="bi"><div class="en">Pre-tax investment income in 1976 improved to $10,820,000 from $8,918,000 as invested assets built up substantially, both from better levels of profitability and from gains in premium volume.</div><div class="zh">1976年税前投资收益从891.8万美元增至1082万美元，主要得益于盈利水平提升和保费收入增长带动下可投资资产的显著扩大。</div></div>
+<div class="bi"><div class="en">In recent reports we have noted the unrealized depreciation in our bond account, but stated that we considered such market fluctuations of minor importance as our liquidity and general financial strength made it improbable that bonds would have to be sold at times other than those of our choice. The bond market rallied substantially in 1976, giving us moderate net unrealized gains at yearend in the bond portfolios of both our bank and insurance companies. This, too, is of minor importance since our intention is to hold a large portion of our bonds to maturity. The corollary to higher bond prices is that lower earnings are produced by the new funds generated for investment. On balance, we prefer a situation where our bond portfolio has a current market value less than carrying value, but more attractive rates are available on issues purchased with newly-generated funds.</div><div class="zh">在近期报告中，我们提到了债券账户存在未实现亏损，但同时表示认为这类市场波动影响不大——因为我们的流动性和整体财务实力使我们几乎不必在非自愿的时机出售债券。1976年债券市场大幅反弹，使我们旗下银行和保险公司的债券投资组合在年末呈现出适度的未实现净收益。这同样并不重要，因为我们打算将大部分债券持有至到期。债券价格上涨的另一面，是新增投资资金所能获得的收益率有所下降。权衡利弊，我们更愿意看到债券组合的市场价值低于账面价值，这样用新增资金购入的品种反而能享有更具吸引力的收益率。</div></div>
+<div class="bi"><div class="en">Last year we stated that we expected 1976 to be a year of realized capital gains and, indeed, gains of $9,962,000 before tax, primarily from stocks, were realized during the year. It presently appears that 1977 also will be a year of net realized capital gains. We now have a substantial unrealized gain in our stock portfolio as compared to a substantial unrealized loss several years ago. Here again we consider such market fluctuations from year to year relatively unimportant; unrealized appreciation in our equity holdings, which amounted to $45.7 million at yearend, has declined by about $5 million as this is written on March 21st.</div><div class="zh">去年我们预计1976年将实现资本利得，事实上我们当年实现了996.2万美元的税前资本利得，主要来自股票。目前看来，1977年同样会是净资本利得的一年。与前几年持有大量未实现亏损相比，我们的股票投资组合现在坐拥可观的未实现收益。对此，我们同样认为年复一年的市场波动相对并不重要；我们股票持仓的未实现增值在年末高达4570万美元，但截至3月21日撰写本信之时，已减少了约500万美元。</div></div>
+<div class="bi"><div class="en">However, we consider the yearly business progress of the companies in which we own stocks to be very important. And here, we have been delighted by the 1976 business performance achieved by most of our portfolio companies. If the business results continue excellent over a period of years, we are certain eventually to achieve good financial results from our stock holdings, regardless of wide year-to-year fluctuations in market values.</div><div class="zh">然而，我们极为重视所持股公司每年业务进展本身。在这一点上，1976年我们大多数持仓公司的业绩表现令我们十分满意。只要公司的业务成果在数年内持续优秀，无论市场价值年复一年如何大幅波动，我们终将从股票持仓中获得良好的财务回报——对此我们深信不疑。</div></div>
+<div class="bi"><div class="en">Our equity holdings with a market value of over $3 million on December 31, 1976 were as follows:</div><div class="zh">截至1976年12月31日，我们持有市值超过300万美元的股票如下：</div></div>
+<div class="tw"><table class="bi-table"><tr><th><span class="t-en">No. of Shares</span><span class="t-zh">股数</span></th><th><span class="t-en">Company</span><span class="t-zh">公司</span></th><th><span class="t-en">Cost</span><span class="t-zh">成本（美元）</span></th></tr><tr><td><span class="t-en">141,987</span><span class="t-zh"></span></td><td><span class="t-en">California Water Service Company</span><span class="t-zh">加州自来水公司</span></td><td><span class="t-en">$3,608,711</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">1,986,953</span><span class="t-zh"></span></td><td><span class="t-en">Government Employees Insurance Company Convertible Preferred</span><span class="t-zh">政府雇员保险公司可转换优先股</span></td><td><span class="t-en">19,416,635</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">1,294,308</span><span class="t-zh"></span></td><td><span class="t-en">Government Employees Insurance Company Common Stock</span><span class="t-zh">政府雇员保险公司普通股</span></td><td><span class="t-en">4,115,670</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">395,100</span><span class="t-zh"></span></td><td><span class="t-en">Interpublic Group of Companies</span><span class="t-zh">Interpublic 集团</span></td><td><span class="t-en">4,530,615</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">562,900</span><span class="t-zh"></span></td><td><span class="t-en">Kaiser Industries, Inc.</span><span class="t-zh">凯撒工业</span></td><td><span class="t-en">8,270,871</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">188,900</span><span class="t-zh"></span></td><td><span class="t-en">Munsingwear, Inc.</span><span class="t-zh">Munsingwear 公司</span></td><td><span class="t-en">3,398,404</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">83,400</span><span class="t-zh"></span></td><td><span class="t-en">National Presto Industries, Inc.</span><span class="t-zh">National Presto 工业</span></td><td><span class="t-en">1,689,896</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">170,800</span><span class="t-zh"></span></td><td><span class="t-en">Ogilvy &amp; Mather International</span><span class="t-zh">奥美国际</span></td><td><span class="t-en">2,762,433</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en">934,300</span><span class="t-zh"></span></td><td><span class="t-en">The Washington Post Company Class B</span><span class="t-zh">华盛顿邮报公司 B 类股</span></td><td><span class="t-en">10,627,604</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en"></span><span class="t-zh"></span></td><td><span class="t-en">Total</span><span class="t-zh">合计</span></td><td><span class="t-en">$58,420,839</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en"></span><span class="t-zh"></span></td><td><span class="t-en">All other Holdings</span><span class="t-zh">其他持股</span></td><td><span class="t-en">16,974,375</span><span class="t-zh"></span></td></tr><tr><td><span class="t-en"></span><span class="t-zh"></span></td><td><span class="t-en">Total Equities</span><span class="t-zh">股票投资合计</span></td><td><span class="t-en">$75,395,214</span><span class="t-zh"></span></td></tr></table></div>
+<div class="bi"><div class="en">You will notice that our major equity holdings are relatively few. We select such investments on a long-term basis, weighing the same factors as would be involved in the purchase of 100% of an operating business: (1) favorable long-term economic characteristics; (2) competent and honest management; (3) purchase price attractive when measured against the yardstick of value to a private owner; and (4) an industry with which we are familiar and whose long-term business characteristics we feel competent to judge. It is difficult to find investments meeting such a test, and that is one reason for our concentration of holdings. We simply can’t find one hundred different securities that conform to our investment requirements. However, we feel quite comfortable concentrating our holdings in the much smaller number that we do identify as attractive.</div><div class="zh">你会注意到，我们的主要持股相当集中。我们的投资选择立足长期，所考量的因素与100%收购一家企业时并无二致：（1）良好的长期经济特质；（2）称职且诚实的管理层；（3）以私有化标准衡量具有吸引力的买入价格；（4）我们所熟悉的行业，且有能力判断其长期商业特征。能够同时满足这些条件的投资机会并不多见，这也是我们集中持股的原因之一。我们实在找不到一百只符合我们投资要求的股票。但集中持有少数我们认定具有吸引力的标的，我们感到十分踏实。</div></div>
+<div class="bi"><div class="en">Our intention usually is to maintain equity positions for a long time, but sometimes we will make a purchase with a shorter expected time horizon such as Kaiser Industries. Here a distribution of securities and cash from the parent company is expected to be initiated in 1977. Purchases were made in 1976 after the announcement of the distribution plan by Kaiser management.</div><div class="zh">我们通常打算长期持有股权，但偶尔也会在预期持有期较短的情况下买入，凯撒工业就是一例。该公司预计将于1977年启动母公司的证券和现金分配。我们在凯撒管理层公布分配方案后，于1976年买入了这只股票。</div></div>
+<div class="bi-head"><div class="en">Banking</div><div class="zh">银行业务</div></div>
+<div class="bi"><div class="en">Eugene Abegg, Chief Executive of Illinois National Bank and Trust Company of Rockford, Illinois, our banking subsidiary, continues to lead the parade among bankers—just as he has even since he opened the bank in 1931.</div><div class="zh">我们的银行子公司——伊利诺伊州罗克福德市伊利诺伊国民银行暨信托公司 (Illinois National Bank and Trust Company of Rockford, Illinois) 的首席执行官吉恩·阿贝格 (Eugene Abegg)，依然领跑银行界——一如他自1931年创立该行以来始终如此。</div></div>
+<div class="bi"><div class="en">Recently, National City Corp. of Cleveland, truly an outstandingly well-managed bank, ran an ad stating “the ratio of earnings to average assets was 1.34% in 1976 which we believe to be the best percentage for any major banking company.” Among the really large banks this was the best earnings achievement but, at the Illinois National Bank, earnings were close to 50% better than those of National City, or approximately 2% of average assets.</div><div class="zh">最近，克利夫兰国民城市公司 (National City Corp. of Cleveland)——一家管理确实出色的银行——刊登广告称：“1976年我们的平均资产收益率为1.34%，我们相信这是所有主要银行中最好的成绩。”在真正的大型银行中，这确实是最佳盈利表现——但伊利诺伊国民银行的盈利比国民城市公司高出近50%，平均资产收益率约为2%。</div></div>
+<div class="bi-head"><div class="en">This outstanding earnings record again was achieved while:</div><div class="zh">这一出色的盈利纪录，是在以下条件下再次实现的：</div></div>
+<div class="bi"><div class="en">paying maximum rates of interest on all consumer savings instruments (time deposits now make up well over two-thirds of the deposit base at the Illinois National Bank),</div><div class="zh">（1）对所有储蓄工具支付最高利率（定期存款目前已占伊利诺伊国民银行存款基础的三分之二以上）；</div></div>
+<div class="bi"><div class="en">maintaining an outstanding liquidity position (Federal Funds sold plus U. S. Government and Agency issues of under six months’ duration presently are approximately equal to demand deposits), and</div><div class="zh">（2）保持极佳的流动性（卖出的联邦基金加上期限六个月以内的美国政府及机构债券，目前规模约等于活期存款总额）；</div></div>
+<div class="bi"><div class="en">avoiding high-yield but second-class loans (net loan losses in 1976 came to about $12,000, or .02% of outstanding loans, a very tiny fraction of the ratio prevailing in 1976 in the banking industry).</div><div class="zh">（3）回避高收益但质量低劣的贷款（1976年净贷款损失约为1.2万美元，坏账率约为0.02%，与1976年银行业的普遍水平相比，这一比例微乎其微）。</div></div>
+<div class="bi"><div class="en">Cost control is an important factor in the bank’s success. Employment is still at about the level existing at the time of purchase in 1969 despite growth in consumer time deposits from $30 million to $90 million and considerable expansion in other activities such as trust, travel and data processing.</div><div class="zh">成本控制是该行成功的重要因素。尽管消费者定期存款从3000万美元增长至9000万美元，信托、旅行和数据处理等业务也大幅扩张，该行的员工人数仍维持在1969年收购时的水平。</div></div>
+<div class="bi-head"><div class="en">Blue Chip Stamps</div><div class="zh">蓝筹印花公司</div></div>
+<div class="bi"><div class="en">During 1976 we increased our interest in Blue Chip Stamps, and by yearend we held about 33% of that company’s outstanding shares. Our interest in Blue Chip Stamps is of growing importance to us. Summary financial reports of Blue Chip Stamps are contained in the footnotes to our attached financial statements. Moreover, shareholders of Berkshire Hathaway Inc. are urged to obtain the current and subsequent annual reports of Blue Chip Stamps by requesting them from Mr. Robert H. Bird, Secretary, Blue Chip Stamps, 5801 South Eastern Avenue, Los Angeles, California 90040.</div><div class="zh">1976年我们增持了蓝筹印花公司 (Blue Chip Stamps) 的股份，年末时已持有该公司约33%的流通股。蓝筹印花对我们的重要性与日俱增。蓝筹印花的简要财务报告已列于所附财务报表的脚注中。此外，伯克希尔·哈撒韦公司的股东如需获取蓝筹印花当期及后续年报，可向蓝筹印花公司秘书罗伯特·H·伯德 (Robert H. Bird) 先生索取，地址：加利福尼亚州洛杉矶市东南大道5801号蓝筹印花公司，邮编90040。</div></div>
+<div class="bi-head"><div class="en">Miscellaneous</div><div class="zh">其他事项</div></div>
+<div class="bi"><div class="en">K &amp; W Products has performed well in its first year as a subsidiary of Berkshire Hathaway Inc. Both sales and earnings were up moderately over 1975.</div><div class="zh">K &amp; W 产品公司作为伯克希尔·哈撒韦的子公司，第一年便表现良好，销售额和收益均较1975年有所增长。</div></div>
+<div class="bi"><div class="en">We have less than four years remaining to comply with requirement that our bank be divested by December 31, 1980. We intend to accomplish such a divestiture in a manner that minimizes disruption to the bank and produces good results for our shareholders. Most probably this will involve a spin-off of bank shares in 1980.</div><div class="zh">按照规定，我们须于1980年12月31日前完成银行业务的剥离，距今不足四年。我们打算以对银行影响最小、同时为股东创造最佳回报的方式完成此次剥离。最有可能的方案是于1980年以分拆上市的形式将银行股份派发给股东。</div></div>
+<div class="bi"><div class="en">We also hope at some point to merge with Diversified Retailing Company, Inc. Both corporate simplification and enhanced ownership position in Blue Chip Stamps would be benefits of such a merger. However, it is unlikely that anything will be proposed in this regard during 1977.</div><div class="zh">我们也希望在某个合适的时机与多元零售公司 (Diversified Retailing Company, Inc.) 实现合并。这样的合并既有利于简化公司架构，也将有助于提升我们在蓝筹印花的持股比例。不过，1977年内提出具体合并方案的可能性不大。</div></div>
+<div class="bi-head"><div class="en">Warren E. Buffett, Chairman</div><div class="zh">沃伦·E·巴菲特 (Warren E. Buffett)<br>董事长</div></div>
+</div>
+<div class="bottom"><a href="index.html">← 返回早期信目录</a> · <a href="../index.html">回到主站</a></div>
+<script>
+(function(){
+  var KEY='brk-read-v1';
+  var store={};
+  try{ store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+  function norm(){ return location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,''); }
+  var path=norm();
+  var cards=document.querySelectorAll('.grid .card');
+  var isIndex=cards.length>0;
+  function pct(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(h<=0) return 1;
+    return Math.max(0,Math.min(1,window.scrollY/h));
+  }
+
+  if(!isIndex){
+    try{ history.scrollRestoration='manual'; }catch(e){}
+    var rec=store[path];
+    var ticking=false;
+    function snap(){ store[path]={p:pct(),t:Date.now()}; save(); }
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){ snap(); ticking=false; });
+    },{passive:true});
+    window.addEventListener('pagehide',snap);
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) snap(); });
+
+    function showToast(percent){
+      if(document.querySelector('.rb-toast')) return;
+      var d=document.createElement('div');
+      d.className='rb-toast';
+      d.innerHTML='<span>已恢复上次读到 '+percent+'%</span><a href="#" id="rb-top">从头开始</a>';
+      document.body.appendChild(d);
+      var a=document.getElementById('rb-top');
+      if(a) a.addEventListener('click',function(e){
+        e.preventDefault();
+        window.__rbReset=true; window.scrollTo(0,0);
+        if(store[path]){ store[path].p=0; save(); }
+        d.remove();
+      });
+      setTimeout(function(){ if(d.parentNode) d.remove(); },9000);
+    }
+    function restore(){
+      if(window.__rbReset) return;
+      if(!rec || typeof rec.p!=='number' || rec.p<=0.02 || rec.p>=0.995) return;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      if(h<=0) return;
+      window.scrollTo(0,Math.round(rec.p*h));
+      showToast(Math.round(rec.p*100));
+    }
+    var tries=0;
+    function attempt(){ restore(); if(++tries<6) setTimeout(attempt,140); }
+    if(document.readyState==='complete') attempt(); else window.addEventListener('load',attempt);
+    setTimeout(attempt,50);
+  } else {
+    var newest=null;
+    var base=path.replace(/\/$/,'');
+    cards.forEach(function(card){
+      var href=card.getAttribute('href')||'';
+      if(!/\d{4}\.html$/.test(href)) return;
+      var k=base+'/'+href;
+      var r=store[k];
+      if(!r || typeof r.p!=='number' || r.p<=0.005) return;
+      var p=Math.round(r.p*100);
+      var badge=document.createElement('span');
+      badge.className='rb-badge'+(p>=98?' done':'');
+      badge.textContent=p>=98?'已读完':'读到 '+p+'%';
+      var st=card.querySelector('.st');
+      if(st) st.appendChild(badge); else card.appendChild(badge);
+      if(!newest || (r.t||0)>newest.t) newest={k:k,t:r.t||0,p:p};
+    });
+    if(newest){
+      var bar=document.createElement('div');
+      bar.className='rb-resume';
+      var name=newest.k.split('/').pop().replace('.html','');
+      bar.innerHTML='<span>上次读到 <b>'+name+'</b> · '+newest.p+'%</span><a href="'+newest.k.split('/').pop()+'">继续阅读 →</a>';
+      document.body.insertBefore(bar,document.body.firstChild);
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var KEY='brk-letter-lang';
+  var mode=localStorage.getItem(KEY)||'both';
+  function apply(){
+    document.body.classList.remove('lang-en','lang-zh');
+    if(mode==='en'||mode==='zh') document.body.classList.add('lang-'+mode);
+    document.querySelectorAll('.langbar button').forEach(function(b){
+      b.classList.toggle('on',b.dataset.lang===mode);
+    });
+  }
+  document.querySelectorAll('.langbar button').forEach(function(b){
+    b.addEventListener('click',function(){mode=b.dataset.lang;localStorage.setItem(KEY,mode);apply();});
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

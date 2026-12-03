@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>1965 · Berkshire Hathaway Letter to Shareholders</title>
+<style>
+:root{--bg:#faf9f6;--ink:#23272e;--muted:#6b7280;--line:#e7e5e0;--accent:#b42318;--accent2:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+     line-height:1.65}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:16px 20px}
+.top .wrap{max-width:860px;margin:0 auto;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.top a{color:var(--accent2);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top .sp{flex:1}
+.letter{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+.letter h1{font-size:26px;margin:0 0 4px;letter-spacing:.2px}
+.letter .sub{color:var(--muted);font-size:14px;margin:0 0 6px}
+.letter .src{color:var(--muted);font-size:12px;margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.letter .src a{color:var(--accent2);text-decoration:none}
+.body{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.78;color:#1c1f24}
+.body p{margin:0 0 1.05em;text-align:justify;hyphens:auto}
+.body h2,.body h3{font-family:Georgia,"Times New Roman",serif;text-align:center;font-weight:700;
+                  margin:1.8em 0 .9em;font-size:19px}
+.body h3{font-size:16px}
+.body .rule{text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.6em 0;font-family:Georgia,serif}
+.body pre{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:12.5px;
+          line-height:1.45;white-space:pre;overflow-x:auto;background:#f3f1ec;border:1px solid var(--line);
+          border-radius:8px;padding:14px 16px;margin:1.2em 0}
+.body table{border-collapse:collapse;margin:1.4em auto;font-family:Georgia,serif;font-size:13.5px;max-width:100%}
+.body td,.body th{border:1px solid #cfcbc2;padding:4px 8px;vertical-align:top;text-align:left}
+.body th{background:#f0eee8;font-weight:700}
+.body .ctr{text-align:center;font-family:Georgia,serif;font-weight:700;font-size:18px;margin:1.6em 0 .8em}
+.body strong{font-weight:700}
+.body em{font-style:italic}
+.bottom{max-width:860px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
+.bottom a{color:var(--accent2);text-decoration:none}
+
+/* brk-mobile-fix */
+
+@media (max-width: 640px){
+  .letter{padding:20px 14px 48px}
+  .top{padding:12px 14px}
+  .top .wrap{gap:10px;font-size:13px}
+  .letter h1{font-size:22px}
+  .body{font-size:16px;line-height:1.72}
+  .body p.ind{text-indent:2em}
+  .body p.sig{text-align:right;margin-top:1.6em}
+  .body pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;
+            word-break:break-word!important;font-size:10.5px;line-height:1.5;
+            padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .bottom{padding:0 14px 40px}
+}
+
+/* brk-bilingual-v1 */
+.body .bi{margin:0 0 1.15em}
+.body .bi .en{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.7;
+              margin:0 0 .35em;text-align:justify;hyphens:auto}
+.body .bi .zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+              font-size:15px;line-height:1.8;color:#374151;margin:0;text-align:justify}
+.body .bi-head{margin:1.8em 0 .9em;text-align:center}
+.body .bi-head .en,.body .bi-head .zh{display:block}
+.body .bi-head .zh{font-family:-apple-system,"PingFang SC",sans-serif;font-size:15px;color:var(--muted);margin-top:2px}
+.body pre.bi-table{white-space:pre;overflow-x:auto;font-size:11px}
+body.lang-en .body .zh,body.lang-en .body .bi-head .zh{display:none}
+body.lang-zh .body .en,body.lang-zh .body .bi-head .en{display:none}
+body.lang-zh .body{font-size:16px}
+.langbar{max-width:860px;margin:0 auto;padding:10px 20px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.langbar span{color:var(--muted);margin-right:4px}
+.langbar button{font:inherit;padding:5px 12px;border:1px solid var(--line);background:#fff;color:var(--ink);
+                border-radius:14px;cursor:pointer}
+.langbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:640px){
+  .langbar{padding:10px 14px 0}
+  .body .bi .en{font-size:15.5px}
+  .body .bi .zh{font-size:15px}
+  .body pre.bi-table{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10.5px}
+}
+/* brk-table-v1 */
+.body .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
+.body table.bi-table{border-collapse:collapse;margin:0 auto;max-width:100%;
+  font-family:Georgia,"Times New Roman",serif;font-size:13px}
+.body table.bi-table th,.body table.bi-table td{border:1px solid #cfcbc2;
+  padding:5px 9px;vertical-align:top;white-space:nowrap}
+.body table.bi-table th{background:#f0eee8;font-weight:700;white-space:normal}
+.body table.bi-table .t-en{display:block}
+.body table.bi-table .t-zh{display:block;font-weight:400;margin-top:1px;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:.88em;color:var(--muted)}
+body.lang-en .body table.bi-table .t-zh,
+body.lang-zh .body table.bi-table .t-en{display:none}
+@media(max-width:640px){
+  .body table.bi-table{font-size:11.5px}
+  .body table.bi-table th,.body table.bi-table td{padding:4px 6px}
+  .body table.bi-table .t-zh{font-size:11px}
+}
+.body .sig{text-align:right}.body .sig .en,.body .sig .zh{text-align:right}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="index.html">← 目录</a><a href="1966.html">1966 →</a><a href="../letters/index.html">1977–2024 →</a><a href="https://berkshireletters.com/1965/letter" rel="noopener" target="_blank">英文来源 ↗</a><span class="sp"></span></div></div>
+<div class="langbar"><span>语言</span><button data-lang="both" type="button">中英对照</button><button data-lang="en" type="button">英文</button><button data-lang="zh" type="button">中文</button></div>
+<main class="letter">
+<h1>1965 · Berkshire Hathaway Letter to Shareholders</h1>
+<p class="sub">伯克希尔·哈撒韦致股东信 · 1965 · 查尔斯·A·蔡斯与肯尼思·V·蔡斯署名（沃伦·巴菲特执笔）</p>
+<p class="src">November 9, 1965 · 英文原文：<a href="https://berkshireletters.com/1965/letter" rel="noopener" target="_blank">The Berkshire Archive</a> · 中文译文：<a href="https://an-cheon.github.io/posts/buffett-berkshire-1965/" rel="noopener" target="_blank">An Cheon 译本</a> · （沃伦·巴菲特执笔）</p>
+</main>
+<div class="body" style="max-width:860px;margin:0 auto;padding:0 20px 60px">
+<div class="bi-head"><div class="en">To the Stockholders of Berkshire Hathaway Inc.:</div><div class="zh">致伯克希尔·哈撒韦公司 (Berkshire Hathaway Inc.) 全体股东：</div></div>
+<div class="bi"><div class="en">The fiscal year ended October 2, 1965 resulted in net earnings of $2,279,206 as compared to net earnings of $125,586 for the prior year. These net earnings do not reflect any nonrecurring losses incurred on the disposal of assets due to the permanent closing of the King Philip Plants A and E in Fall River, Massachusetts, as such losses have been charged to a reserve previously established for such purpose.</div><div class="zh">截至1965年10月2日的本财年，公司实现净利润2,279,206美元，而上一财年净利润仅为125,586美元。由于永久关闭马萨诸塞州福尔里弗市 (Fall River, Massachusetts) 的菲利普国王工厂 (King Philip) A分厂和E分厂所产生的非经常性资产处置损失，并未计入本财年净利润——该损失已全额冲抵此前为此专项提存的准备金。</div></div>
+<div class="bi"><div class="en">Because of loss carryovers, no federal income taxes were payable by the Corporation with respect to either of these years; however, to prevent any misleading interpretation of future earnings when loss carryovers shall not be available, the Corporation has included in computing net earnings for 1965 and 1964 a charge substantially equal to the federal income taxes that would have been payable with respect to results of operations during each of these years.</div><div class="zh">由于享有亏损结转抵扣，公司就上述两个年度均无需缴纳联邦所得税。然而，为避免日后亏损结转不再可用时对未来收益产生误导性解读，公司在计算1965年和1964年净利润时，已按两个年度各自实际经营成果所应缴联邦所得税的相当金额计入了费用。</div></div>
+<div class="bi"><div class="en">The Corporation is continuing to operate King Philip Plant D in Warren, Rhode Island, and the Hathaway Synthetic, Box Loom and Home Fabrics Divisions in New Bedford, Massachusetts.</div><div class="zh">公司目前继续运营位于罗德岛州沃伦市 (Warren, Rhode Island) 的菲利普国王D分厂，以及马萨诸塞州新贝德福德市 (New Bedford, Massachusetts) 的哈撒韦合成纤维部门、梭箱织机部门和家居纺织品部门。</div></div>
+<div class="bi"><div class="en">During 1965 raw material, stock in process and cloth inventories were decreased by $1,411,967 and bank loans of $2,500,000 were paid off. Also, during the year the Corporation purchased 120,231 of its own shares, leaving a total of 1,017,547 shares outstanding at the end of the fiscal year.</div><div class="zh">1965年，公司原材料、在制品及布料库存共减少了1,411,967美元，250万美元的银行贷款已全数还清。此外，本年度公司回购了自身股份120,231股，财年末在外流通股数合计为1,017,547股。</div></div>
+<div class="bi"><div class="en">The Corporation made a substantial reduction in its overhead costs during the fiscal year just ended. Approximately $811,812 was invested by the Corporation during the year in the purchase of new machinery in a continuing effort to reduce costs and to improve quality. This program will continue during the current fiscal year.</div><div class="zh">刚刚结束的本财年，公司大幅削减了管理费用。年内共投入约811,812美元采购新机器，持续推进降本增效、提升产品质量的工作，该计划将在新财年继续推进。</div></div>
+<div class="bi"><div class="en">A major portion of the machinery at King Philip Plant E Division has been sold. We expect to dispose of the remaining portion of this plant during the current fiscal year. This will complete the liquidation of our unprofitable plants. The proposed sale of the King Philip E Division will make it necessary to provide storage for raw cotton and grey cloth for the King Philip D Division at the Hathaway Division Plant C (former Langshaw Mill). Plans are under way to accomplish this within the current fiscal year.</div><div class="zh">菲利普国王E分厂的大部分机器已售出，剩余机器预计将在新财年内完成处置，届时公司对亏损工厂的清算工作将画上句号。E分厂出售后，原为菲利普国王D分厂存放的原棉和坯布，需改存至哈撒韦C分厂（即原兰肖工厂 Langshaw Mill）。相关安排目前正有序推进，计划在新财年内完成。</div></div>
+<div class="bi"><div class="en">After more than fifty years of service, Mr. Seabury Stanton resigned as a director and as President and Mr. Kenneth V. Chace was elected to succeed him. At the same time, Mr. John K. Stanton resigned as a director and as Treasurer and Clerk. Mr. Harold V. Banks was elected to succeed him as Treasurer and Clerk.</div><div class="zh">在服务公司逾五十年后，西伯里·斯坦顿先生 (Seabury Stanton) 辞去董事及总裁职务，由肯尼思·V·蔡斯先生 (Kenneth V. Chace) 当选接任。与此同时，约翰·K·斯坦顿先生 (John K. Stanton) 亦辞去董事职务，不再兼任财务主管与公司秘书，由哈罗德·V·班克斯先生 (Harold V. Banks) 当选接替上述职务。</div></div>
+<div class="bi"><div class="en">All divisions of the Corporation currently have substantial backlogs of unfilled orders and we presently anticipate that operations for the coming year will continue to be profitable.</div><div class="zh">目前公司各部门均积累了大量未履行的订单，我们预期来年的经营将继续保持盈利。</div></div>
+<div class="bi"><div class="en">We wish to express our thanks to all the employees of the Corporation whose loyal cooperation and efforts have helped to make this year successful.</div><div class="zh">在此，我们向公司全体员工致以诚挚的谢意——正是他们的忠诚协作与辛勤付出，使本年度取得了这样的成绩。</div></div>
+<div class="bi-head"><div class="en">Malcolm G. Chace, Jr. Chairman of the Board</div><div class="zh">马尔科姆·G·蔡斯二世 (Malcolm G. Chace, Jr.)<br>董事长</div></div>
+<div class="bi-head"><div class="en">Kenneth V. Chace President</div><div class="zh">肯尼思·V·蔡斯 (Kenneth V. Chace)<br>总裁</div></div>
+</div>
+<div class="bottom"><a href="index.html">← 返回早期信目录</a> · <a href="../index.html">回到主站</a></div>
+<script>
+(function(){
+  var KEY='brk-read-v1';
+  var store={};
+  try{ store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+  function norm(){ return location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,''); }
+  var path=norm();
+  var cards=document.querySelectorAll('.grid .card');
+  var isIndex=cards.length>0;
+  function pct(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(h<=0) return 1;
+    return Math.max(0,Math.min(1,window.scrollY/h));
+  }
+
+  if(!isIndex){
+    try{ history.scrollRestoration='manual'; }catch(e){}
+    var rec=store[path];
+    var ticking=false;
+    function snap(){ store[path]={p:pct(),t:Date.now()}; save(); }
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){ snap(); ticking=false; });
+    },{passive:true});
+    window.addEventListener('pagehide',snap);
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) snap(); });
+
+    function showToast(percent){
+      if(document.querySelector('.rb-toast')) return;
+      var d=document.createElement('div');
+      d.className='rb-toast';
+      d.innerHTML='<span>已恢复上次读到 '+percent+'%</span><a href="#" id="rb-top">从头开始</a>';
+      document.body.appendChild(d);
+      var a=document.getElementById('rb-top');
+      if(a) a.addEventListener('click',function(e){
+        e.preventDefault();
+        window.__rbReset=true; window.scrollTo(0,0);
+        if(store[path]){ store[path].p=0; save(); }
+        d.remove();
+      });
+      setTimeout(function(){ if(d.parentNode) d.remove(); },9000);
+    }
+    function restore(){
+      if(window.__rbReset) return;
+      if(!rec || typeof rec.p!=='number' || rec.p<=0.02 || rec.p>=0.995) return;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      if(h<=0) return;
+      window.scrollTo(0,Math.round(rec.p*h));
+      showToast(Math.round(rec.p*100));
+    }
+    var tries=0;
+    function attempt(){ restore(); if(++tries<6) setTimeout(attempt,140); }
+    if(document.readyState==='complete') attempt(); else window.addEventListener('load',attempt);
+    setTimeout(attempt,50);
+  } else {
+    var newest=null;
+    var base=path.replace(/\/$/,'');
+    cards.forEach(function(card){
+      var href=card.getAttribute('href')||'';
+      if(!/\d{4}\.html$/.test(href)) return;
+      var k=base+'/'+href;
+      var r=store[k];
+      if(!r || typeof r.p!=='number' || r.p<=0.005) return;
+      var p=Math.round(r.p*100);
+      var badge=document.createElement('span');
+      badge.className='rb-badge'+(p>=98?' done':'');
+      badge.textContent=p>=98?'已读完':'读到 '+p+'%';
+      var st=card.querySelector('.st');
+      if(st) st.appendChild(badge); else card.appendChild(badge);
+      if(!newest || (r.t||0)>newest.t) newest={k:k,t:r.t||0,p:p};
+    });
+    if(newest){
+      var bar=document.createElement('div');
+      bar.className='rb-resume';
+      var name=newest.k.split('/').pop().replace('.html','');
+      bar.innerHTML='<span>上次读到 <b>'+name+'</b> · '+newest.p+'%</span><a href="'+newest.k.split('/').pop()+'">继续阅读 →</a>';
+      document.body.insertBefore(bar,document.body.firstChild);
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var KEY='brk-letter-lang';
+  var mode=localStorage.getItem(KEY)||'both';
+  function apply(){
+    document.body.classList.remove('lang-en','lang-zh');
+    if(mode==='en'||mode==='zh') document.body.classList.add('lang-'+mode);
+    document.querySelectorAll('.langbar button').forEach(function(b){
+      b.classList.toggle('on',b.dataset.lang===mode);
+    });
+  }
+  document.querySelectorAll('.langbar button').forEach(function(b){
+    b.addEventListener('click',function(){mode=b.dataset.lang;localStorage.setItem(KEY,mode);apply();});
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
