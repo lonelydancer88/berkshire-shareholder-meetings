@@ -90,14 +90,30 @@ html[data-theme="dark"] .rb-badge.done{background:#1b3a26;color:#8fd6a8}
 <script id="brk-theme-js">
 (function(){
 var K='brk-theme';
-function apply(t){document.documentElement.setAttribute('data-theme',t);}
-var t=localStorage.getItem(K)||'light';apply(t);
+var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+function sys(){return mq&&mq.matches?'dark':'light';}
+function pref(){var v=localStorage.getItem(K);return (v==='light'||v==='dark')?v:'auto';}
+function apply(){
+var p=pref(),t=(p==='auto'?sys():p);
+document.documentElement.setAttribute('data-theme',t);
+var b=document.getElementById('brk-theme-toggle');
+if(b){var label=p==='auto'?'跟随系统':(p==='dark'?'夜间':'日间');
+b.textContent=p==='auto'?'◐':(p==='dark'?'☀':'☾');
+b.title='主题：'+label+'（点击切换）';b.setAttribute('aria-label',b.title);}
+}
+apply();
 var b=document.createElement('button');
-b.setAttribute('aria-label','切换夜间模式');b.title='切换夜间模式（偏好自动保存）';
-b.textContent=t==='dark'?'☀':'☾';
+b.id='brk-theme-toggle';
+b.setAttribute('aria-label','切换主题');b.title='切换主题';
 b.style.cssText='position:fixed;right:14px;bottom:14px;z-index:99999;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel,#1e2128);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)';
-b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';apply(n);localStorage.setItem(K,n);b.textContent=n==='dark'?'☀':'☾';};
-if(document.body)document.body.appendChild(b);
+b.onclick=function(){
+var p=pref(),n=p==='auto'?'light':(p==='light'?'dark':'auto');
+if(n==='auto')localStorage.removeItem(K);else localStorage.setItem(K,n);
+apply();};
+if(document.body){document.body.appendChild(b);apply();}
+else document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(b);apply();});
+if(mq){if(mq.addEventListener)mq.addEventListener('change',apply);else if(mq.addListener)mq.addListener(apply);}
+window.addEventListener('storage',function(e){if(e.key===K)apply();});
 })();
 </script>
 </body>

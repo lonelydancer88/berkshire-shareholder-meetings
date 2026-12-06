@@ -95,7 +95,20 @@ body.lang-zh .body table.bi-table .t-en{display:none}
   .body table.bi-table .t-zh{font-size:11px}
 }
 .body .quote{border-left:3px solid var(--line);padding-left:14px}.body .item{padding-left:1em;text-indent:-1em}.body .sec{margin:1.5em 0 .8em;padding:0 0 0 10px;border-left:3px solid var(--accent);text-align:left}.body .sec .en{font-family:Georgia,serif;font-size:15px;font-weight:700;color:var(--ink)}.body .sec .zh{font-size:16px;font-weight:700;color:var(--ink);margin-top:2px}body.lang-en .body .sec .zh,body.lang-zh .body .sec .en{display:none}
-</style></head>
+</style><style id="brk-theme-css">
+html[data-theme="dark"]{--bg:#15171c;--ink:#e8e8e8;--muted:#9ca3af;--line:#343840;--accent:#ff6b5e;--accent2:#7aa2f7;--panel:#1e2128;--panel2:#262a33}
+html[data-theme="dark"] body{background:var(--bg)!important;color:var(--ink)!important}
+html[data-theme="dark"] .top,html[data-theme="dark"] header,html[data-theme="dark"] .card,html[data-theme="dark"] .rb-resume,html[data-theme="dark"] .rb-toast,html[data-theme="dark"] .langbar button,html[data-theme="dark"] .item,html[data-theme="dark"] footer,html[data-theme="dark"] .bi-head,html[data-theme="dark"] .nav{background:var(--panel)!important;color:var(--ink)!important}
+html[data-theme="dark"] .body,html[data-theme="dark"] .body .bi .zh,html[data-theme="dark"] .sub,html[data-theme="dark"] .src,html[data-theme="dark"] .tip,html[data-theme="dark"] p,html[data-theme="dark"] li,html[data-theme="dark"] .bottom,html[data-theme="dark"] .meta{color:var(--ink)!important}
+html[data-theme="dark"] a{color:var(--accent2)!important}
+html[data-theme="dark"] .body pre,html[data-theme="dark"] .body pre.bi-table,html[data-theme="dark"] .body table.bi-table th,html[data-theme="dark"] .body th{background:var(--panel2)!important;color:var(--ink)!important}
+html[data-theme="dark"] .body td,html[data-theme="dark"] .body th,html[data-theme="dark"] .body table.bi-table th,html[data-theme="dark"] .body table.bi-table td{border-color:var(--line)!important}
+html[data-theme="dark"] .dl,html[data-theme="dark"] .langbar button.on{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+html[data-theme="dark"] .bottom,html[data-theme="dark"] .meta,html[data-theme="dark"] .st,html[data-theme="dark"] .sub{color:var(--muted)!important}
+html[data-theme="dark"] .card{border-color:var(--line)!important}
+html[data-theme="dark"] .rb-badge.done{background:#1b3a26;color:#8fd6a8}
+</style>
+</head>
 <body>
 <div class="top"><div class="wrap"><a href="../letters/index.html">← 历年股东信目录</a><a href="1962-2.html">← 1962年合伙人信(2)</a><a href="1963-1.html">1963年合伙人信(1) →</a><a href="https://buffett-letters.com/02-letters/partnership/1962年合伙人信(3)" rel="noopener" target="_blank">中文来源 ↗</a><span class="sp"></span></div></div>
 <div class="langbar"><span>语言</span><button data-lang="both" type="button">中英对照</button><button data-lang="en" type="button">英文</button><button data-lang="zh" type="button">中文</button></div>
@@ -281,4 +294,33 @@ body.lang-zh .body table.bi-table .t-en{display:none}
   });
   apply();
 })();
-</script></body></html>
+</script><script id="brk-theme-js">
+(function(){
+var K='brk-theme';
+var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+function sys(){return mq&&mq.matches?'dark':'light';}
+function pref(){var v=localStorage.getItem(K);return (v==='light'||v==='dark')?v:'auto';}
+function apply(){
+var p=pref(),t=(p==='auto'?sys():p);
+document.documentElement.setAttribute('data-theme',t);
+var b=document.getElementById('brk-theme-toggle');
+if(b){var label=p==='auto'?'跟随系统':(p==='dark'?'夜间':'日间');
+b.textContent=p==='auto'?'◐':(p==='dark'?'☀':'☾');
+b.title='主题：'+label+'（点击切换）';b.setAttribute('aria-label',b.title);}
+}
+apply();
+var b=document.createElement('button');
+b.id='brk-theme-toggle';
+b.setAttribute('aria-label','切换主题');b.title='切换主题';
+b.style.cssText='position:fixed;right:14px;bottom:14px;z-index:99999;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel,#1e2128);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)';
+b.onclick=function(){
+var p=pref(),n=p==='auto'?'light':(p==='light'?'dark':'auto');
+if(n==='auto')localStorage.removeItem(K);else localStorage.setItem(K,n);
+apply();};
+if(document.body){document.body.appendChild(b);apply();}
+else document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(b);apply();});
+if(mq){if(mq.addEventListener)mq.addEventListener('change',apply);else if(mq.addListener)mq.addListener(apply);}
+window.addEventListener('storage',function(e){if(e.key===K)apply();});
+})();
+</script>
+</body></html>
