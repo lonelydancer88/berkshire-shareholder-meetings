@@ -22,6 +22,19 @@
   .foot{margin-top:48px;padding-top:18px;border-top:1px solid var(--line)}
   .foot a{color:var(--accent2);text-decoration:none;font-size:14px;font-weight:600}
 </style>
+<style id="brk-theme-css">
+html[data-theme="dark"]{--bg:#15171c;--ink:#e8e8e8;--muted:#9ca3af;--line:#343840;--accent:#ff6b5e;--accent2:#7aa2f7;--panel:#1e2128;--panel2:#262a33}
+html[data-theme="dark"] body{background:var(--bg)!important;color:var(--ink)!important}
+html[data-theme="dark"] .top,html[data-theme="dark"] header,html[data-theme="dark"] .card,html[data-theme="dark"] .rb-resume,html[data-theme="dark"] .rb-toast,html[data-theme="dark"] .langbar button,html[data-theme="dark"] .item,html[data-theme="dark"] footer,html[data-theme="dark"] .bi-head,html[data-theme="dark"] .nav{background:var(--panel)!important;color:var(--ink)!important}
+html[data-theme="dark"] .body,html[data-theme="dark"] .body .bi .zh,html[data-theme="dark"] .sub,html[data-theme="dark"] .src,html[data-theme="dark"] .tip,html[data-theme="dark"] p,html[data-theme="dark"] li,html[data-theme="dark"] .bottom,html[data-theme="dark"] .meta{color:var(--ink)!important}
+html[data-theme="dark"] a{color:var(--accent2)!important}
+html[data-theme="dark"] .body pre,html[data-theme="dark"] .body pre.bi-table,html[data-theme="dark"] .body table.bi-table th,html[data-theme="dark"] .body th{background:var(--panel2)!important;color:var(--ink)!important}
+html[data-theme="dark"] .body td,html[data-theme="dark"] .body th,html[data-theme="dark"] .body table.bi-table th,html[data-theme="dark"] .body table.bi-table td{border-color:var(--line)!important}
+html[data-theme="dark"] .dl,html[data-theme="dark"] .langbar button.on{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+html[data-theme="dark"] .bottom,html[data-theme="dark"] .meta,html[data-theme="dark"] .st,html[data-theme="dark"] .sub{color:var(--muted)!important}
+html[data-theme="dark"] .card{border-color:var(--line)!important}
+html[data-theme="dark"] .rb-badge.done{background:#1b3a26;color:#8fd6a8}
+</style>
 </head>
 <body>
 <img class="cover" src="covers/2018.png" alt="">
@@ -78,5 +91,18 @@
 <p>那年巴菲特用一笔1万美元的推演，把投资最朴素的那层皮剥给大家看：买企业，像买农场，看的是产出，不是报价。会计利润会骗人，债券在低利率下近乎荒谬，而真正的锚，始终是那门生意本身能不能一直赚钱。别人恐慌犯错的时候，反而是最好的买点——这话他说了一辈子，2018年又讲了一遍。</p></article>
   <div class="foot"><a href="index.html">&larr; 返回全部年份</a></div>
 </div>
+<script id="brk-theme-js">
+(function(){
+var K='brk-theme';
+function apply(t){document.documentElement.setAttribute('data-theme',t);}
+var t=localStorage.getItem(K)||'light';apply(t);
+var b=document.createElement('button');
+b.setAttribute('aria-label','切换夜间模式');b.title='切换夜间模式（偏好自动保存）';
+b.textContent=t==='dark'?'☀':'☾';
+b.style.cssText='position:fixed;right:14px;bottom:14px;z-index:99999;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel,#1e2128);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)';
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';apply(n);localStorage.setItem(K,n);b.textContent=n==='dark'?'☀':'☾';};
+if(document.body)document.body.appendChild(b);
+})();
+</script>
 </body>
 </html>
